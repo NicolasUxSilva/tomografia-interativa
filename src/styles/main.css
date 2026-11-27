@@ -19,6 +19,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html, body { margin: 0; }
 body {
   background: var(--bg);
@@ -339,3 +340,16 @@ main, .topbar, .site-footer { position: relative; z-index: 2; }
   .ctl { min-width: 36px; height: 36px; }
   .time { min-width: 0; font-size: 16px; }
 }
+
+/* pergunta + feedback podem exceder a altura em telas pequenas: rola dentro do jogo, acima do rodapé */
+.screen-question { overflow-y: auto; overscroll-behavior: contain; }
+.screen-question.is-active { justify-content: safe center; }
+@media (max-width: 640px) { .screen-question { padding-bottom: 96px; } }
+
+/* encaixe de textos grandes em telas estreitas */
+.end-content { width: 100%; padding: 14px 10px; }
+.end-content .end-kicker { font-size: 9px; }
+.end-content h2 { font-size: clamp(11px, 3.2vw, 15px); }
+.end-content .btn-play { font-size: clamp(12px, 3.4vw, 16px); padding: 14px 16px; max-width: 100%; }
+.end-content .btn-play::before, .end-content .btn-play::after { display: none; }
+.screen-end .game-title { font-size: clamp(18px, 6vw, 56px); max-width: 100%; overflow-wrap: anywhere; }

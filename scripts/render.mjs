@@ -24,6 +24,9 @@ const opt = (k, d) => (args.includes(k) ? args[args.indexOf(k) + 1] : d);
 const FPS = +opt('--fps', 20);
 const WORKERS = +opt('--workers', 3);
 const ONLY = opt('--only', null);
+// Escala de saída (1 = nativo 270x480; o site amplia sem suavização). Use --scale 2 para 540x960.
+const OUT_SCALE = +opt('--scale', 1);
+const CRF = opt('--crf', '31');
 const W = 270, H = 480;
 const cacheDir = path.join(root, '.render-cache');
 fs.mkdirSync(cacheDir, { recursive: true });
@@ -136,17 +139,17 @@ timeline.segments.forEach((s, i) => {
   filters.push(`[${i + 1}:a]aformat=sample_rates=48000:channel_layouts=stereo,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,adelay=${ms}|${ms}[a${i}]`);
 });
 filters.push(`${timeline.segments.map((_, i) => `[a${i}]`).join('')}amix=inputs=${timeline.segments.length}:normalize=0:dropout_transition=0,apad,atrim=0:${timeline.total}[aout]`);
-filters.push(`[0:v]scale=${W * 2}:${H * 2}:flags=neighbor,format=yuv420p[vout]`);
+filters.push(`[0:v]scale=${W * OUT_SCALE}:${H * OUT_SCALE}:flags=neighbor,format=yuv420p[vout]`);
 
 const outFile = path.join(root, 'public/video/tomografia-documentario.mp4');
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 const ffArgs = [
-  '-y', '-v', 'error', '-stats',
+  '-y', '-v', 'error',
   '-f', 'concat', '-safe', '0', '-i', list,
   ...audioInputs,
   '-filter_complex', filters.join(';'),
   '-map', '[vout]', '-map', '[aout]',
-  '-c:v', 'libx264', '-preset', 'slow', '-crf', '30', '-tune', 'animation', '-r', String(FPS),
+  '-c:v', 'libx264', '-preset', 'slow', '-crf', CRF, '-tune', 'animation', '-r', String(FPS),
   '-c:a', 'aac', '-b:a', '96k', '-ac', '2',
   '-movflags', '+faststart',
   '-t', String(timeline.total),

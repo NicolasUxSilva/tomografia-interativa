@@ -70,7 +70,7 @@ for (const vp of [{ name: 'desktop', width: 1366, height: 860 }, { name: 'mobile
     await page.click(`.opt[data-opt="${target}"]`);
     if (target === '0') correct++;
     await page.waitForSelector('#feedback:not([hidden])');
-    const ok = await page.$eval('#fbTitle', (e) => e.classList.contains(target === '0' ? 'ok' : 'bad'));
+    const ok = await page.$eval('#fbTitle', (e, cls) => e.classList.contains(cls), target === '0' ? 'ok' : 'bad');
     if (i < 2) await snap(page, `${vp.name}-6-feedback-${i}.png`);
     if (!ok) throw new Error('feedback incorreto na pergunta ' + (i + 1));
     await page.click('#btnNext');

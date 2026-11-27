@@ -173,6 +173,7 @@ export function setupGame({ onBackToDoc }) {
     $('#btnNext').textContent = state.i === QUESTIONS.length - 1 ? 'VER RESULTADO ▶' : 'PRÓXIMA ▶';
     feedback.hidden = false;
     $('#btnNext').focus({ preventScroll: true });
+    requestAnimationFrame(() => $('#btnNext').scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
     renderHud();
     renderProgress();
   }

@@ -63,4 +63,4 @@ O render é feito por etapas (abertura, cada capítulo, final) e guarda o result
 
 O projeto já está pronto: basta importar o repositório na Vercel (framework **Vite**, build `npm run build`, saída `dist`). O `vercel.json` já define isso.
 
-O vídeo final fica em `public/video/tomografia-documentario.mp4`. Para hospedar o vídeo em outro lugar (CDN, bucket), defina a variável de ambiente **`VITE_VIDEO_URL`** na Vercel com a URL do MP4.
+O vídeo final (MP4 H.264 + AAC, 270×480 nativo, ~42 MB, 16:37) fica em `public/video/tomografia-documentario.mp4`; o site o amplia com `image-rendering: pixelated`, sem suavizar os pixels. Para hospedar o vídeo em outro lugar (CDN, bucket), defina a variável de ambiente **`VITE_VIDEO_URL`** na Vercel com a URL do MP4.
