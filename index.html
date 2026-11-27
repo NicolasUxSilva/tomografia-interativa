@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Tomografia — Documentário 3D + Minigame</title>
+  <meta name="description" content="Documentário educativo em 3D low-poly sobre Tomografia Computadorizada, com minigame pixel art para testar seus conhecimentos." />
+  <meta name="theme-color" content="#0a0630" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:title" content="TOMOGRAFIA — Documentário 3D low-poly" />
+  <meta property="og:description" content="Assista ao documentário e teste seus conhecimentos no minigame." />
+  <meta property="og:image" content="/video/poster.png" />
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#documentario" data-nav="doc">
+      <span class="brand-icon" aria-hidden="true"></span>
+      <span>TC<span class="blink">_</span></span>
+    </a>
+    <nav class="tabs" aria-label="Seções">
+      <button class="tab is-active" data-nav="doc">▶ DOCUMENTÁRIO</button>
+      <button class="tab" data-nav="quiz">★ JOGO</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== DOCUMENTÁRIO ===================== -->
+    <section id="view-doc" class="view is-active" aria-labelledby="doc-title">
+      <div class="hero">
+        <div class="hero-text">
+          <p class="kicker">DOCUMENTÁRIO EDUCATIVO · 3D LOW-POLY</p>
+          <h1 id="doc-title" class="title" data-text="TOMOGRAFIA">TOMOGRAFIA</h1>
+          <p class="subtitle">Uma viagem por dentro da <strong>Tomografia Computadorizada</strong>: da descoberta do raio-X à escala de Hounsfield, da máquina por dentro ao exame — em 7 capítulos narrados pelo grupo.</p>
+          <ol class="chapters" id="chapters" aria-label="Capítulos"></ol>
+          <p class="files">
+            <a href="/subtitles/documentario-pt-BR.vtt" download>⬇ LEGENDAS .VTT</a>
+            <a href="/subtitles/documentario-pt-BR.srt" download>⬇ LEGENDAS .SRT</a>
+          </p>
+        </div>
+
+        <div class="console" id="console">
+          <div class="console-screen">
+            <video id="video" playsinline preload="metadata" poster="/video/poster.png" aria-label="Documentário Tomografia"></video>
+            <button class="big-play" id="bigPlay" aria-label="Reproduzir documentário"><span>▶</span></button>
+            <div class="video-error" id="videoError" hidden>
+              <p>NÃO FOI POSSÍVEL CARREGAR O VÍDEO.</p>
+              <small>Verifique a variável <code>VITE_VIDEO_URL</code> ou o arquivo <code>public/video/tomografia-documentario.mp4</code>.</small>
+            </div>
+
+            <!-- Transição ao terminar o vídeo -->
+            <div class="end-overlay" id="endOverlay" hidden>
+              <div class="pixel-wipe" aria-hidden="true"></div>
+              <div class="end-content">
+                <p class="end-kicker">FIM DO DOCUMENTÁRIO</p>
+                <h2>VOCÊ ASSISTIU TUDO!</h2>
+                <p>Agora é hora de testar seus conhecimentos sobre a tomografia em <strong>10 perguntas</strong>.</p>
+                <button class="btn btn-play" id="playNow">JOGAR AGORA</button>
+                <button class="btn btn-ghost" id="rewatch">↺ ASSISTIR DE NOVO</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="controls" id="controls">
+            <button class="ctl" id="btnPlay" aria-label="Reproduzir">▶</button>
+            <div class="seek" id="seek" role="slider" aria-label="Progresso do vídeo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+              <div class="seek-chapters" id="seekChapters"></div>
+              <div class="seek-fill" id="seekFill"></div>
+              <div class="seek-head" id="seekHead"></div>
+            </div>
+            <span class="time" id="time">00:00 / 00:00</span>
+            <button class="ctl" id="btnMute" aria-label="Silenciar">🔊</button>
+            <button class="ctl" id="btnFs" aria-label="Tela cheia">⛶</button>
+          </div>
+          <div class="now-playing" id="nowPlaying">CAPÍTULO —</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MINIGAME ===================== -->
+    <section id="view-quiz" class="view" aria-label="Minigame">
+      <div class="game" id="game">
+        <canvas id="gameScene" class="game-scene" aria-hidden="true"></canvas>
+        <div class="game-dim"></div>
+
+        <!-- HUD -->
+        <div class="hud" id="hud" hidden>
+          <div class="hud-left"><span class="hud-label">FASE</span> <b id="hudPhase">01/10</b><small id="hudTopic">—</small></div>
+          <div class="hud-timer" id="hudTimerWrap">
+            <div class="timer-bar" id="timerBar"></div>
+            <b id="hudTimer">20</b>
+          </div>
+          <div class="hud-right"><span class="hud-label">PONTOS</span> <b id="hudScore">0000</b><small>ACERTOS <b id="hudHits">00/10</b></small></div>
+        </div>
+
+        <!-- Tela inicial do jogo -->
+        <div class="screen screen-intro is-active" id="screenIntro">
+          <p class="kicker">MINIGAME</p>
+          <h2 class="game-title" data-text="TOMO QUEST">TOMO QUEST</h2>
+          <p class="game-sub">TESTE SEU CONHECIMENTO</p>
+          <p class="game-desc">10 fases · uma pergunta por fase · 4 alternativas.<br />Responda sobre o que foi apresentado no documentário. 100 pontos por acerto + bônus de tempo!</p>
+          <button class="btn btn-play" id="btnStart">INICIAR</button>
+          <div class="toggles">
+            <button class="btn btn-small" id="tglTimer" aria-pressed="true">CRONÔMETRO: ON [T]</button>
+            <button class="btn btn-small" id="tglSound" aria-pressed="true">SOM: ON [M]</button>
+          </div>
+          <p class="keys">1-4 ESCOLHER · ENTER CONFIRMAR · P PAUSAR · H ESPIAR CENÁRIO</p>
+        </div>
+
+        <!-- Cartela da fase -->
+        <div class="screen screen-phase" id="screenPhase">
+          <p class="phase-num" id="phaseNum">FASE 01</p>
+          <p class="phase-topic" id="phaseTopic">—</p>
+          <p class="phase-chapter" id="phaseChapter">CAPÍTULO 01</p>
+        </div>
+
+        <!-- Pergunta -->
+        <div class="screen screen-question" id="screenQuestion">
+          <div class="qcard">
+            <p class="qnum" id="qNum">PERGUNTA 1</p>
+            <h3 class="qtext" id="qText">—</h3>
+            <div class="options" id="options" role="group" aria-label="Alternativas"></div>
+            <div class="feedback" id="feedback" hidden>
+              <p class="fb-title" id="fbTitle"></p>
+              <p class="fb-text" id="fbText"></p>
+              <button class="btn btn-next" id="btnNext">PRÓXIMA ▶</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pausa -->
+        <div class="screen screen-pause" id="screenPause">
+          <h3>PAUSADO</h3>
+          <button class="btn btn-play" id="btnResume">CONTINUAR [P]</button>
+        </div>
+
+        <!-- Resultado -->
+        <div class="screen screen-end" id="screenEnd">
+          <canvas id="confetti" class="confetti"></canvas>
+          <p class="kicker">FIM DE JOGO</p>
+          <h2 class="game-title" id="endRank" data-text="">—</h2>
+          <div class="score-box">
+            <div><span>PONTUAÇÃO</span><b id="endScore">0</b></div>
+            <div><span>ACERTOS</span><b id="endHits">0/10</b></div>
+          </div>
+          <div class="end-stars" id="endStars" aria-hidden="true"></div>
+          <div class="end-actions">
+            <button class="btn btn-play" id="btnAgain">JOGAR NOVAMENTE</button>
+            <button class="btn btn-ghost" id="btnBackDoc">VOLTAR AO DOCUMENTÁRIO</button>
+          </div>
+        </div>
+
+        <!-- Rodapé do jogo -->
+        <div class="game-footer" id="gameFooter" hidden>
+          <span class="hud-label">PROGRESSO</span>
+          <div class="progress" id="progress"></div>
+          <div class="game-buttons">
+            <button class="ctl" id="btnPeek" title="Espiar cenário [H]" aria-label="Espiar cenário">👁</button>
+            <button class="ctl" id="btnPause" title="Pausar [P]" aria-label="Pausar">❚❚</button>
+            <button class="ctl" id="btnSound" title="Som [M]" aria-label="Som">🔊</button>
+            <button class="ctl" id="btnGameFs" title="Tela cheia [F]" aria-label="Tela cheia">⛶</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Projeto educativo · Documentário renderizado em 270×480 px (low-poly, flat shading, dithering) · Narração original dos integrantes do grupo.</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

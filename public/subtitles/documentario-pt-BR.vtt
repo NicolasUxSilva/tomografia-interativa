@@ -1,0 +1,1377 @@
+WEBVTT
+
+1
+00:00:07.000 --> 00:00:11.680
+A história da tomografia. A tomografia computadorizada é um exame
+
+2
+00:00:11.680 --> 00:00:15.060
+de imagem que permite observar o interior do corpo humano com bastante
+
+3
+00:00:15.060 --> 00:00:16.260
+precisão.
+
+4
+00:00:16.260 --> 00:00:20.900
+Ela utiliza raios X e tecnologia de computador para produzir imagens
+
+5
+00:00:20.900 --> 00:00:24.220
+detalhadas de órgãos, ossos e tecidos,
+
+6
+00:00:24.220 --> 00:00:27.040
+ajudando os médicos a identificar doenças e lesões.
+
+7
+00:00:27.040 --> 00:00:31.840
+Em 1895 foi a descoberta do raios X.
+
+8
+00:00:31.840 --> 00:00:34.640
+Essa descoberta revolucionou a medicina,
+
+9
+00:00:34.640 --> 00:00:38.760
+pois permitiu que os médicos observassem o interior do corpo humano
+
+10
+00:00:38.760 --> 00:00:41.980
+sem precisar realizar cirurgias.
+
+11
+00:00:41.980 --> 00:00:44.840
+Foi um dos primeiros grandes avanços do exame de imagem.
+
+12
+00:00:45.540 --> 00:00:51.920
+Em 1981, o primeiro exame de tomografia foi realizado,
+
+13
+00:00:53.220 --> 00:00:57.140
+o primeiro exame de tomografia computadorizado em paciente.
+
+14
+00:00:57.140 --> 00:01:00.898
+Essa tecnologia permitiu criar imagens do interior do corpo,
+
+15
+00:01:00.898 --> 00:01:05.681
+principalmente do cérebro, ajudando os médicos a identificar problemas
+
+16
+00:01:05.681 --> 00:01:07.840
+de saúde com mais precisão.
+
+17
+00:01:08.660 --> 00:01:15.239
+Atualmente, os aparelhos da tomografia são muito mais modernos,
+
+18
+00:01:15.239 --> 00:01:16.900
+rápidos e precisos.
+
+19
+00:01:16.900 --> 00:01:19.740
+Eles conseguem produzir imagens detalhadas de diferentes partes do
+
+20
+00:01:19.740 --> 00:01:23.960
+corpo, facilitando o diagnóstico de doenças,
+
+21
+00:01:23.960 --> 00:01:27.640
+tumores, fraturas e outras alterações.
+
+22
+00:01:28.320 --> 00:01:32.140
+Essa evolução tornou os exames mais eficientes e mais importantes
+
+23
+00:01:32.140 --> 00:01:33.100
+para a medicina.
+
+24
+00:01:37.334 --> 00:01:40.474
+Depois que o tomógrafo gira e capta toda a radiação que atravessou
+
+25
+00:01:40.474 --> 00:01:41.374
+o corpo, surge
+
+26
+00:01:41.374 --> 00:01:42.413
+um desafio.
+
+27
+00:01:42.413 --> 00:01:45.294
+Como o computador transforma esses dados físicos em tons de cinza
+
+28
+00:01:45.294 --> 00:01:46.234
+na tela?
+
+29
+00:01:46.234 --> 00:01:48.294
+É aí que entra a escala de Hounsfield,
+
+30
+00:01:48.294 --> 00:01:50.594
+criada por Godfrey Hounsfield,
+
+31
+00:01:50.594 --> 00:01:51.413
+um dos inventores
+
+32
+00:01:51.413 --> 00:01:52.594
+da tomografia.
+
+33
+00:01:52.594 --> 00:01:55.394
+Ela funciona como uma regra universal de densidade.
+
+34
+00:01:55.394 --> 00:01:58.994
+Na física, cada tecido bloqueia raio-x com uma intensidade específica
+
+35
+00:01:58.994 --> 00:01:59.534
+chamada
+
+36
+00:01:59.534 --> 00:02:02.133
+coeficiente de atenuação linear,
+
+37
+00:02:02.133 --> 00:02:05.714
+representado pela letra grega μ (mi).
+
+38
+00:02:05.714 --> 00:02:09.584
+Para padronizar isso em qualquer tomógrafo do mundo,
+
+39
+00:02:09.584 --> 00:02:11.573
+o computador aplica uma fórmula simples
+
+40
+00:02:11.573 --> 00:02:14.434
+usando água destilada como referência.
+
+41
+00:02:14.434 --> 00:02:18.293
+Na prática, o aparelho pega o quanto aquele pedacinho de tecido absorveu
+
+42
+00:02:18.293 --> 00:02:19.454
+de radiação,
+
+43
+00:02:19.454 --> 00:02:24.894
+subtrai o valor referência da água e divide pela diferença entre
+
+44
+00:02:24.894 --> 00:02:27.954
+o ar e a água, multiplicando
+
+45
+00:02:27.954 --> 00:02:29.094
+tudo por mil.
+
+46
+00:02:29.094 --> 00:02:32.019
+Como a atenuação do ar é praticamente zero,
+
+47
+00:02:32.019 --> 00:02:35.573
+a equação compara diretamente
+
+48
+00:02:35.573 --> 00:02:37.853
+o tecido com a água.
+
+49
+00:02:37.853 --> 00:02:41.894
+Com essa conta, a escala ganha dois pontos fixos que nunca mudam.
+
+50
+00:02:41.894 --> 00:02:44.293
+A água fica exatamente no zero,
+
+51
+00:02:44.293 --> 00:02:47.074
+na unidade de Hounsfield, aparecendo como um cis
+
+52
+00:02:47.074 --> 00:02:48.094
+anêutron.
+
+53
+00:02:48.094 --> 00:02:51.834
+O ar, que quase não barra nenhuma radiação,
+
+54
+00:02:51.834 --> 00:02:55.613
+vai para menos mil na unidade de Hounsfield,
+
+55
+00:02:55.613 --> 00:02:57.074
+ficando totalmente preto.
+
+56
+00:02:57.074 --> 00:03:00.814
+Como acontece dentro de nossos pulmões?
+
+57
+00:03:00.814 --> 00:03:04.314
+A partir daí, tudo se organiza nessa régua.
+
+58
+00:03:04.314 --> 00:03:08.870
+A gordura fica entre menos 100 e menos 50,
+
+59
+00:03:08.870 --> 00:03:12.413
+num cinza bem escuro, já os músculos
+
+60
+00:03:12.413 --> 00:03:20.169
+e o fígado e o cérebro ficam entre mais 30 e mais 60,
+
+61
+00:03:20.169 --> 00:03:21.534
+num cinza médio.
+
+62
+00:03:21.534 --> 00:03:24.454
+E lá no topo da escala, acima de mil,
+
+63
+00:03:25.334 --> 00:03:28.574
+estão os ossos e metais, que bloqueiam muita radiação
+
+64
+00:03:28.574 --> 00:03:31.853
+e brilham em um branco intenso na imagem.
+
+65
+00:03:32.974 --> 00:03:37.694
+O detalhe mais incrível disso tudo é que a escala tem mais de 4 mil
+
+66
+00:03:37.694 --> 00:03:39.293
+níveis, mas
+
+67
+00:03:39.293 --> 00:03:42.418
+os olhos humanos só conseguem chegar até algumas dezenas de tons
+
+68
+00:03:42.418 --> 00:03:43.733
+de cinza de uma
+
+69
+00:03:43.733 --> 00:03:44.674
+vez.
+
+70
+00:03:44.674 --> 00:03:48.334
+Por isso, o médico usa um recurso chamado janelamento.
+
+71
+00:03:48.334 --> 00:03:54.714
+Ele ajusta o computador para focar apenas numa faixa específica desses
+
+72
+00:03:54.714 --> 00:03:56.174
+números, com
+
+73
+00:03:56.174 --> 00:04:02.543
+uma janela óssea para ver fraturas ou janela pulmonar para enxergar
+
+74
+00:04:02.543 --> 00:04:04.154
+detalhes bem sutis
+
+75
+00:04:04.154 --> 00:04:04.953
+nos brônquios.
+
+76
+00:04:08.320 --> 00:04:13.040
+Boa tarde, pessoal! Espero que estejam bem e que estejam aconchegados
+
+77
+00:04:13.040 --> 00:04:13.620
+para assistir
+
+78
+00:04:13.620 --> 00:04:16.380
+a nossa apresentação sobre tomografia.
+
+79
+00:04:16.380 --> 00:04:20.480
+E, para começar, queria trazer uma reflexão.
+
+80
+00:04:20.480 --> 00:04:24.320
+Como seria possível observar o interior do corpo humano sem precisar
+
+81
+00:04:24.320 --> 00:04:25.800
+realizar uma cirurgia?
+
+82
+00:04:26.440 --> 00:04:29.800
+É justamente nesse desafio que a física demonstra sua importância
+
+83
+00:04:29.800 --> 00:04:31.320
+para a medicina,
+
+84
+00:04:31.320 --> 00:04:34.320
+por meio da tomografia computadorizada.
+
+85
+00:04:36.020 --> 00:04:38.460
+A tomografia é um exame de diagnóstico por
+
+86
+00:04:38.460 --> 00:04:42.460
+imagem que utiliza raio X e processamento computacional para produzir
+
+87
+00:04:42.460 --> 00:04:43.560
+imagens detalhadas
+
+88
+00:04:43.560 --> 00:04:46.560
+das estruturas internas do organismo.
+
+89
+00:04:46.560 --> 00:04:48.860
+Sua importância vai muito além de simplesmente
+
+90
+00:04:48.860 --> 00:04:52.880
+mostrar órgãos. Ela permite identificar alterações,
+
+91
+00:04:52.880 --> 00:04:54.480
+investigar doenças e auxiliar
+
+92
+00:04:54.480 --> 00:04:57.900
+os profissionais de saúde na tomada de decisões.
+
+93
+00:04:57.900 --> 00:05:00.020
+Mas o que torna essa tecnologia
+
+94
+00:05:00.020 --> 00:05:02.540
+tão interessante do ponto de vista da física?
+
+95
+00:05:03.200 --> 00:05:05.480
+Seu funcionamento está baseado principalmente
+
+96
+00:05:05.480 --> 00:05:10.080
+na interação da radiação eletromagnética com a matéria.
+
+97
+00:05:10.080 --> 00:05:11.880
+Dentro do tomógrafo, existe um
+
+98
+00:05:11.880 --> 00:05:16.480
+tubo que produz raio X. Esses raio X são emitidos enquanto o equipamento
+
+99
+00:05:16.480 --> 00:05:17.100
+gira ao redor
+
+100
+00:05:17.100 --> 00:05:21.460
+do paciente, realizando medições de diferentes ângulos.
+
+101
+00:05:21.460 --> 00:05:23.340
+Ao atravessarem o corpo,
+
+102
+00:05:23.340 --> 00:05:27.200
+eles encontram tecidos com diferentes densidades de composições que
+
+103
+00:05:27.200 --> 00:05:28.900
+absorvem ou espalham a
+
+104
+00:05:28.900 --> 00:05:31.220
+sensação de maneiras distintas.
+
+105
+00:05:31.220 --> 00:05:34.120
+É nesse momento que acontece um fenômeno fundamental,
+
+106
+00:05:34.540 --> 00:05:38.987
+a atenuação do raio X, que corresponde à redução da intensidade da
+
+107
+00:05:38.987 --> 00:05:41.040
+radiação ao atravessar os
+
+108
+00:05:41.040 --> 00:05:46.360
+tecidos. Por exemplo, os ossos apresentam maior atenuação e aparecem
+
+109
+00:05:46.360 --> 00:05:47.220
+mais brancos nas
+
+110
+00:05:47.220 --> 00:05:52.000
+imagens. Já o ar dos pulmões apresenta baixa atenuação e aparece
+
+111
+00:05:52.000 --> 00:05:54.620
+preto. Os músculos e
+
+112
+00:05:54.620 --> 00:05:59.520
+os tecidos aparecem em diferentes tonalidades de cinza.
+
+113
+00:05:59.520 --> 00:06:02.240
+Essas diferenças são captadas por
+
+114
+00:06:02.240 --> 00:06:05.434
+detectores e enviadas para um computador,
+
+115
+00:06:05.434 --> 00:06:08.460
+que utiliza cálculos matemáticos e algoritmos para
+
+116
+00:06:08.460 --> 00:06:14.077
+reconstruir imagens em cortes transversais e até mesmo em três dimensões.
+
+117
+00:06:14.977 --> 00:06:15.340
+Um dos
+
+118
+00:06:15.340 --> 00:06:19.540
+princípios físicos que ajudam a explicar esse processo é a lei de
+
+119
+00:06:19.540 --> 00:06:20.320
+Beer-Lambert,
+
+120
+00:06:20.320 --> 00:06:24.360
+que demonstra matematicamente como a intensidade da radiação diminui
+
+121
+00:06:24.360 --> 00:06:25.600
+ao atravessar determinado
+
+122
+00:06:25.600 --> 00:06:31.080
+material. Agora precisamos entender a importância disso para a sociedade.
+
+123
+00:06:32.060 --> 00:06:33.740
+A tomografia representa um
+
+124
+00:06:33.740 --> 00:06:37.180
+grande avanço porque permite investigar regiões internas do organismo
+
+125
+00:06:37.180 --> 00:06:39.220
+com rapidez e precisão,
+
+126
+00:06:39.220 --> 00:06:41.880
+auxiliando na identificação de hemorragias,
+
+127
+00:06:41.880 --> 00:06:44.840
+fraturas, alterações pulmonares e diversas
+
+128
+00:06:44.840 --> 00:06:49.700
+condições. É claro que existe uma questão importante.
+
+129
+00:06:50.640 --> 00:06:52.820
+Por utilizar a radiação ionizante,
+
+130
+00:06:52.820 --> 00:06:56.340
+o exame precisa ser realizado com indicação adequada e controle da
+
+131
+00:06:56.340 --> 00:06:58.220
+dose, mas isso não
+
+132
+00:06:58.220 --> 00:07:01.260
+diminui sua importância. Pelo contrário,
+
+133
+00:07:01.260 --> 00:07:03.360
+demonstra como o desenvolvimento científico
+
+134
+00:07:03.360 --> 00:07:06.980
+precisa caminhar junto com a responsabilidade e a segurança.
+
+135
+00:07:07.640 --> 00:07:09.620
+Portanto, podemos concluir que a
+
+136
+00:07:09.620 --> 00:07:12.800
+tomografia é muito mais do que um equipamento médico.
+
+137
+00:07:12.800 --> 00:07:14.260
+Ela é a demonstração de como
+
+138
+00:07:14.260 --> 00:07:18.720
+o conhecimento da física associados à matemática e à tecnologia podem
+
+139
+00:07:18.720 --> 00:07:19.860
+ser transformados em
+
+140
+00:07:19.860 --> 00:07:22.740
+ferramentas que ajudam a preservar vidas.
+
+141
+00:07:22.740 --> 00:07:25.000
+E isso mostra que a física não está presente apenas
+
+142
+00:07:25.000 --> 00:07:29.400
+nos livros e nas fórmulas, mas também em tecnologias que transformam
+
+143
+00:07:29.400 --> 00:07:30.360
+a nossa sociedade.
+
+144
+00:07:32.880 --> 00:07:34.880
+Entendendo um pouco sobre o raio-x,
+
+145
+00:07:34.880 --> 00:07:38.111
+as imagens de raio-x são interpretadas por meio de diferenças de
+
+146
+00:07:38.111 --> 00:07:38.760
+brilho.
+
+147
+00:07:38.760 --> 00:07:42.240
+Cada tonalidade pode indicar a quantidade de energia dos raio-x que
+
+148
+00:07:42.240 --> 00:07:45.160
+atravessou o material antes de chegar ao detector.
+
+149
+00:07:45.720 --> 00:07:48.743
+Áreas cinzentas podem representar tecidos moles ou estruturas de
+
+150
+00:07:48.743 --> 00:07:50.580
+densidade intermediária.
+
+151
+00:07:50.580 --> 00:07:53.008
+O branco representa materiais densos,
+
+152
+00:07:53.008 --> 00:07:54.240
+como os ossos.
+
+153
+00:07:54.240 --> 00:07:57.820
+Partes escuras representam áreas menos densas ou o acúmulo de ar.
+
+154
+00:08:01.014 --> 00:08:06.234
+Você já pode pensar o que acontece lá dentro quando fazemos uma tomografia,
+
+155
+00:08:06.234 --> 00:08:06.654
+diferente de
+
+156
+00:08:06.654 --> 00:08:10.834
+um raio-x comum, que tira apenas uma foto chapada onde o órgão fica
+
+157
+00:08:10.834 --> 00:08:12.234
+sobreposto.
+
+158
+00:08:12.234 --> 00:08:16.794
+O tomógrafo cria imagens em fatias super detalhadas e até reconstruções
+
+159
+00:08:16.794 --> 00:08:17.654
+em 3D no
+
+160
+00:08:17.654 --> 00:08:18.794
+nosso corpo.
+
+161
+00:08:18.794 --> 00:08:22.054
+E ele faz isso combinando o raio-x com uma matemática.
+
+162
+00:08:22.694 --> 00:08:24.834
+Olhando para a estrutura do equipamento,
+
+163
+00:08:24.834 --> 00:08:27.374
+tudo funciona como uma coreografia de alta
+
+164
+00:08:27.374 --> 00:08:28.114
+precisão.
+
+165
+00:08:28.114 --> 00:08:33.114
+Primeiro, o paciente se deita na mesa de exame que desliza suavemente
+
+166
+00:08:33.114 --> 00:08:34.654
+dentro daquele túnel
+
+167
+00:08:34.654 --> 00:08:37.694
+em formato de anel, chamado gantry.
+
+168
+00:08:37.694 --> 00:08:40.874
+Por dentro desse anel existem duas peças principais posicionadas
+
+169
+00:08:40.874 --> 00:08:42.694
+exatamente uma de
+
+170
+00:08:42.694 --> 00:08:43.994
+frente para a outra.
+
+171
+00:08:43.994 --> 00:08:48.074
+De um lado o tubo de raio-x e do outro o detector de imagem.
+
+172
+00:08:48.514 --> 00:08:52.074
+Quando o exame começa, esse anel interno gira em altíssima velocidade
+
+173
+00:08:52.074 --> 00:08:52.914
+ao redor do
+
+174
+00:08:52.914 --> 00:08:54.994
+paciente enquanto a mesa avança.
+
+175
+00:08:54.994 --> 00:08:57.978
+Conforme o tubo dispara feixes de raio-x,
+
+176
+00:08:57.978 --> 00:09:00.294
+cada parte do corpo absorve uma radiação
+
+177
+00:09:00.294 --> 00:09:01.434
+de um jeito.
+
+178
+00:09:01.434 --> 00:09:02.874
+Os ossos, que são muito densos,
+
+179
+00:09:02.874 --> 00:09:04.274
+bloqueiam quase tudo.
+
+180
+00:09:04.274 --> 00:09:07.234
+Os músculos e os órgãos absorvem um pouco,
+
+181
+00:09:07.234 --> 00:09:08.834
+e o ar dos pulmões deixa passar
+
+182
+00:09:08.834 --> 00:09:09.934
+direto.
+
+183
+00:09:09.934 --> 00:09:15.074
+O detector do outro lado capta essas diferenças em centenas de ângulos
+
+184
+00:09:15.074 --> 00:09:15.974
+e manda tudo
+
+185
+00:09:15.974 --> 00:09:22.034
+para o computador, que transforma esses dados nos tons de cinza que
+
+186
+00:09:22.034 --> 00:09:22.594
+os médicos
+
+187
+00:09:22.594 --> 00:09:23.754
+analisam.
+
+188
+00:09:24.254 --> 00:09:28.614
+É exatamente por causa desse caminho da radiação que a gente precisa
+
+189
+00:09:28.614 --> 00:09:31.774
+tirar brincos, zíperes,
+
+190
+00:09:31.774 --> 00:09:34.214
+chaves ou qualquer metal externo.
+
+191
+00:09:34.214 --> 00:09:36.594
+Diferente da ressonância magnética,
+
+192
+00:09:36.594 --> 00:09:38.854
+o tomógrafo não tem ímãs, então não
+
+193
+00:09:38.854 --> 00:09:41.754
+existe o risco de ser puxado do aparelho.
+
+194
+00:09:41.754 --> 00:09:45.726
+O problema é que o metal é denso demais e funciona como uma parede
+
+195
+00:09:45.726 --> 00:09:46.174
+que bloqueia
+
+196
+00:09:46.174 --> 00:09:47.394
+o raio-x.
+
+197
+00:09:47.394 --> 00:09:50.214
+Quando o tubo gira e encontra o objeto metálico,
+
+198
+00:09:50.214 --> 00:09:51.734
+o detector fica cego naquele
+
+199
+00:09:51.734 --> 00:09:52.594
+ponto.
+
+200
+00:09:52.594 --> 00:09:55.974
+Na hora de montar a imagem, o computador se confunde com a falta
+
+201
+00:09:55.974 --> 00:09:57.014
+de dados e
+
+202
+00:09:57.014 --> 00:10:00.539
+cria raios que brilham em formato de estrela,
+
+203
+00:10:00.539 --> 00:10:02.214
+que borram a imagem e
+
+204
+00:10:02.214 --> 00:10:04.814
+podem esconder exatamente o que o médico precisa ver.
+
+205
+00:10:11.423 --> 00:10:14.803
+Agora, vamos falar sobre os principais processos físicos envolvidos
+
+206
+00:10:14.803 --> 00:10:15.863
+no funcionamento de uma
+
+207
+00:10:15.863 --> 00:10:17.303
+tomografia.
+
+208
+00:10:17.303 --> 00:10:20.103
+Para entender como esse exame consegue produzir imagens do interior
+
+209
+00:10:20.103 --> 00:10:21.343
+do corpo humano, precisamos
+
+210
+00:10:21.343 --> 00:10:23.731
+conhecer três conceitos, os raios X,
+
+211
+00:10:23.731 --> 00:10:27.183
+a absorção e a atenuação da radiação e o processamento
+
+212
+00:10:27.183 --> 00:10:28.163
+computacional.
+
+213
+00:10:28.583 --> 00:10:32.063
+Esses três processos trabalham juntos e são fundamentais para o funcionamento
+
+214
+00:10:32.063 --> 00:10:33.183
+do aparelho.
+
+215
+00:10:33.183 --> 00:10:35.263
+O primeiro conceito são os raios X,
+
+216
+00:10:35.263 --> 00:10:37.103
+que são um tipo de onda eletromagnética.
+
+217
+00:10:37.103 --> 00:10:40.003
+Para entender melhor, ondas eletromagnéticas são formas de energia
+
+218
+00:10:40.003 --> 00:10:41.103
+que conseguem se propagar
+
+219
+00:10:41.103 --> 00:10:42.303
+pelo espaço.
+
+220
+00:10:42.303 --> 00:10:44.803
+Um exemplo que conhecemos muito bem é a luz.
+
+221
+00:10:44.803 --> 00:10:47.623
+A diferença é que os raios X possuem uma frequência muito maior e
+
+222
+00:10:47.623 --> 00:10:48.383
+uma energia mais
+
+223
+00:10:48.383 --> 00:10:50.103
+elevada do que a luz visível.
+
+224
+00:10:50.103 --> 00:10:51.683
+Por causa dessas características,
+
+225
+00:10:51.683 --> 00:10:53.443
+eles conseguem atravessar diferentes estruturas
+
+226
+00:10:53.443 --> 00:10:54.483
+do nosso corpo.
+
+227
+00:10:55.223 --> 00:10:58.623
+Durante o exame, o aparelho emite raios X em direção ao paciente.
+
+228
+00:10:58.623 --> 00:11:02.343
+Esses raios atravessam o organismo e permitem obter informações sobre
+
+229
+00:11:02.343 --> 00:11:03.303
+as estruturas internas
+
+230
+00:11:03.303 --> 00:11:04.543
+do corpo humano.
+
+231
+00:11:04.543 --> 00:11:07.283
+É justamente essa capacidade de atravessar os tecidos que tornam
+
+232
+00:11:07.283 --> 00:11:08.283
+os raios X tão importantes
+
+233
+00:11:08.283 --> 00:11:10.823
+para a realização da tomografia.
+
+234
+00:11:10.823 --> 00:11:13.963
+Mas os raios X não atravessam todas as partes do corpo humano da
+
+235
+00:11:13.963 --> 00:11:15.083
+mesma maneira.
+
+236
+00:11:15.083 --> 00:11:17.382
+É aí que entra o segundo conceito,
+
+237
+00:11:17.382 --> 00:11:19.723
+a absorção e a atenuação da radiação.
+
+238
+00:11:20.303 --> 00:11:22.583
+Quando os raios X atravessam o nosso organismo,
+
+239
+00:11:22.583 --> 00:11:24.243
+parte dessa radiação é absorvida
+
+240
+00:11:24.243 --> 00:11:26.583
+ou sofre interações com os tecidos,
+
+241
+00:11:26.583 --> 00:11:28.923
+fazendo com que sua intensidade diminua.
+
+242
+00:11:28.923 --> 00:11:31.623
+Essa redução é chamada de atenuação.
+
+243
+00:11:31.623 --> 00:11:34.723
+Isso acontece porque cada estrutura do nosso corpo possui características
+
+244
+00:11:34.723 --> 00:11:35.903
+diferentes.
+
+245
+00:11:35.903 --> 00:11:38.903
+Por exemplo, os ossos absorvem e atenuam uma quantidade maior de
+
+246
+00:11:38.903 --> 00:11:39.803
+raios X,
+
+247
+00:11:39.803 --> 00:11:43.543
+enquanto os músculos e os órgãos permitem uma passagem maior da radiação.
+
+248
+00:11:43.543 --> 00:11:46.643
+Já o ar oferece pouca resistência e passagem desses raios.
+
+249
+00:11:47.983 --> 00:11:50.063
+Mas por que essa diferença é importante?
+
+250
+00:11:50.563 --> 00:11:53.243
+Porque ela permite que o aparelho identifique as diferentes estruturas
+
+251
+00:11:53.243 --> 00:11:53.963
+do nosso corpo,
+
+252
+00:11:53.963 --> 00:11:56.863
+afinal, dependendo do tecido que os raios X atravessam,
+
+253
+00:11:56.863 --> 00:12:00.983
+uma quantidade diferente de radiação consegue chegar até os sensores.
+
+254
+00:12:00.983 --> 00:12:03.903
+E é justamente a partir dessas diferenças que a tomografia consegue
+
+255
+00:12:03.903 --> 00:12:05.123
+distinguir os ossos,
+
+256
+00:12:05.123 --> 00:12:08.163
+os órgãos e os outros tecidos nas imagens.
+
+257
+00:12:08.163 --> 00:12:11.003
+Bom, agora que a gente já entendeu como os raios X atravessam o corpo
+
+258
+00:12:11.003 --> 00:12:13.943
+e como cada tecido interfere na passagem da radiação,
+
+259
+00:12:13.943 --> 00:12:15.343
+a gente chega ao terceiro conceito,
+
+260
+00:12:15.343 --> 00:12:17.023
+o processamento computacional.
+
+261
+00:12:17.503 --> 00:12:20.723
+Mas como todas essas informações se transformam em uma imagem,
+
+262
+00:12:20.723 --> 00:12:23.683
+Dentro do aparelho existem sensores que funcionam como detectores
+
+263
+00:12:23.683 --> 00:12:24.543
+de raios X.
+
+264
+00:12:24.543 --> 00:12:26.723
+Depois que a radiação atravessa o corpo,
+
+265
+00:12:26.723 --> 00:12:28.923
+esses sensores recebem os raios que conseguiram passar
+
+266
+00:12:28.923 --> 00:12:32.643
+e registram a quantidade de radiação que chegou até eles.
+
+267
+00:12:33.143 --> 00:12:35.183
+Essas informações são enviadas para um computador
+
+268
+00:12:35.183 --> 00:12:38.583
+que realiza diversos cálculos matemáticos para interpretar os dados
+
+269
+00:12:38.583 --> 00:12:39.743
+recebidos.
+
+270
+00:12:40.183 --> 00:12:43.303
+A partir desses cálculos, o computador consegue reconstruir imagens
+
+271
+00:12:43.303 --> 00:12:46.243
+que representam diferentes cortes internos do corpo humano.
+
+272
+00:12:46.243 --> 00:12:49.083
+Podemos imaginar esse processo como a montagem de um quebra-cabeça.
+
+273
+00:12:49.083 --> 00:12:51.083
+Os sensores fornecem as informações,
+
+274
+00:12:51.083 --> 00:12:54.583
+o computador reúne e organiza esses dados até formar uma imagem.
+
+275
+00:12:54.583 --> 00:12:57.503
+Portanto, o computador não recebe uma fotografia pronta.
+
+276
+00:12:57.503 --> 00:12:59.743
+Ele utiliza as informações captadas pelos sensores
+
+277
+00:12:59.743 --> 00:13:02.903
+para calcular e reconstruir uma imagem da tomografia.
+
+278
+00:13:03.403 --> 00:13:05.843
+Então, resumindo, os três processos trabalham juntos.
+
+279
+00:13:05.843 --> 00:13:07.663
+Primeiro os raios X atravessam o corpo,
+
+280
+00:13:07.663 --> 00:13:10.023
+depois as diferenças de absorção e atenuação
+
+281
+00:13:10.023 --> 00:13:12.923
+permitem os sensores identificar estruturas internas.
+
+282
+00:13:13.363 --> 00:13:15.543
+E por último, os sensores captam as informações
+
+283
+00:13:15.543 --> 00:13:17.583
+e o computador transforma esses dados em imagens.
+
+284
+00:13:21.097 --> 00:13:25.877
+A tomografia é uma tecnologia muito importante na medicina moderna,
+
+285
+00:13:25.877 --> 00:13:29.917
+pois permite observar o interior do corpo humano com bastante precisão,
+
+286
+00:13:29.917 --> 00:13:33.502
+ajudando os profissionais da saúde a identificar diferentes doenças
+
+287
+00:13:33.502 --> 00:13:34.617
+e alterações.
+
+288
+00:13:34.617 --> 00:13:38.957
+Na neurologia, por exemplo, a tomografia permite identificar alterações
+
+289
+00:13:38.957 --> 00:13:39.657
+no cérebro,
+
+290
+00:13:39.657 --> 00:13:42.997
+auxiliando na investigação de problemas neurológicos.
+
+291
+00:13:42.997 --> 00:13:47.037
+Já na pneumologia, ela é utilizada para avaliar os pulmões,
+
+292
+00:13:47.037 --> 00:13:50.897
+ajudando a identificar doenças e alterações respiratórias.
+
+293
+00:13:50.897 --> 00:13:56.596
+Na ortopedia, os exames ajudam a investigar fraturas e lesões ósseas,
+
+294
+00:13:56.596 --> 00:13:59.397
+permitindo uma análise mais detalhada dos ossos.
+
+295
+00:13:59.397 --> 00:14:03.817
+Na oncologia, a tomografia é importante para avaliar tumores e acompanhar
+
+296
+00:14:03.817 --> 00:14:05.617
+sua evolução durante o tratamento.
+
+297
+00:14:05.617 --> 00:14:09.936
+Na cardiologia, ela pode auxiliar no estudo do coração e dos vasos
+
+298
+00:14:09.936 --> 00:14:14.577
+sanguíneos, contribuindo para a investigação de problemas cardiovasculares.
+
+299
+00:14:14.577 --> 00:14:19.057
+E, por fim, nas emergências, sua rapidez é fundamental para investigar
+
+300
+00:14:19.057 --> 00:14:23.157
+lesões internas, principalmente em situações que exigem um diagnóstico
+
+301
+00:14:23.157 --> 00:14:24.097
+rápido.
+
+302
+00:14:24.097 --> 00:14:27.977
+Portanto, podemos perceber que a tomografia vai muito além de um
+
+303
+00:14:27.977 --> 00:14:28.877
+simples exame.
+
+304
+00:14:28.877 --> 00:14:32.837
+Ela é uma ferramenta essencial para auxiliar os médicos no diagnóstico,
+
+305
+00:14:32.837 --> 00:14:37.077
+no acompanhamento e no tratamento de diversas condições de saúde.
+
+306
+00:14:37.077 --> 00:14:40.337
+Mas a tomografia não se limita à área da saúde.
+
+307
+00:14:40.337 --> 00:14:44.077
+Na indústria, por exemplo, ela é utilizada para analisar peças e
+
+308
+00:14:44.077 --> 00:14:45.477
+equipamentos por dentro,
+
+309
+00:14:45.477 --> 00:14:47.217
+identificando possíveis defeitos,
+
+310
+00:14:47.217 --> 00:14:51.257
+rachaduras e falhas sem precisar desmontar ou destruir o objeto.
+
+311
+00:14:51.257 --> 00:14:56.197
+Na segurança aeroportuária, alguns equipamentos utilizam a tomografia
+
+312
+00:14:56.197 --> 00:14:59.257
+para analisar as bagagens em diferentes ângulos,
+
+313
+00:14:59.257 --> 00:15:02.897
+permitindo visualizar melhor os objetos em seu interior.
+
+314
+00:15:02.897 --> 00:15:05.817
+Na arqueologia e na paleontologia,
+
+315
+00:15:05.817 --> 00:15:09.197
+essa tecnologia permite estudar objetos históricos,
+
+316
+00:15:09.197 --> 00:15:13.317
+fósseis e até estruturas internas de ossos antigos sem danificá-los.
+
+317
+00:15:13.317 --> 00:15:16.957
+Já na geologia, pode ser utilizado para estudar rochas,
+
+318
+00:15:16.957 --> 00:15:19.837
+minerais e a estrutura interna de amostras de solo,
+
+319
+00:15:19.837 --> 00:15:22.817
+contribuindo para pesquisas científicas.
+
+320
+00:15:22.817 --> 00:15:27.377
+Dessa forma, podemos perceber também que até a tomografia vai muito
+
+321
+00:15:27.377 --> 00:15:28.937
+além dos hospitais.
+
+322
+00:15:28.937 --> 00:15:32.757
+Sua capacidade de visualizar estruturas internas sem precisar destruí
+
+323
+00:15:32.757 --> 00:15:33.137
+-las
+
+324
+00:15:33.137 --> 00:15:35.877
+faz ela uma tecnologia importante para a medicina,
+
+325
+00:15:35.877 --> 00:15:37.777
+a indústria, a ciência e a segurança.
+
+326
+00:15:41.210 --> 00:15:45.370
+As imagens de raios X são interpretadas principalmente pelas diferenças
+
+327
+00:15:45.370 --> 00:15:47.290
+de brilho e tonalidade.
+
+328
+00:15:47.290 --> 00:15:50.350
+Isso acontece porque cada material do corpo permite a passagem de
+
+329
+00:15:50.350 --> 00:15:52.270
+uma quantidade diferente de radiação.
+
+330
+00:15:52.790 --> 00:15:56.030
+Por exemplo, os ossos aparecem brancos porque são mais densos e absorvem
+
+331
+00:15:56.030 --> 00:15:57.830
+uma quantidade maior dos raios X.
+
+332
+00:15:57.830 --> 00:16:01.290
+Já as regiões mais escuras representam áreas menos densas,
+
+333
+00:16:01.290 --> 00:16:02.470
+como as que contêm ar,
+
+334
+00:16:02.470 --> 00:16:05.150
+porque permitem que mais radiação chegue ao detector.
+
+335
+00:16:05.710 --> 00:16:09.080
+Também existem as regiões acinzentadas,
+
+336
+00:16:09.080 --> 00:16:12.950
+que podem representar os tecidos moles como músculos e órgãos,
+
+337
+00:16:12.950 --> 00:16:15.350
+que possuem uma densidade intermediária.
+
+338
+00:16:16.330 --> 00:16:19.750
+Então, resumindo, quanto mais os raios X são absorvidos por uma estrutura
+
+339
+00:16:19.750 --> 00:16:20.890
+mais clara,
+
+340
+00:16:20.890 --> 00:16:22.710
+ela tende a aparecer na imagem.
+
+341
+00:16:22.710 --> 00:16:25.070
+Quanto mais radiação consegue atravessar,
+
+342
+00:16:25.070 --> 00:16:26.630
+mais escura ela aparece.
+
+343
+00:16:26.630 --> 00:16:29.930
+É justamente essa diferença que permite identificar as estruturas
+
+344
+00:16:29.930 --> 00:16:30.710
+internas do corpo.

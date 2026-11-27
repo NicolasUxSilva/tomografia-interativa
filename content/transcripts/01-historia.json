@@ -1,0 +1,924 @@
+{
+ "file": "História da tomografia.mp3",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 9.1,
+   "text": "A história da tomografia. A tomografia computadorizada é um exame de imagem que permite observar o interior do corpo humano com bastante precisão.",
+   "words": [
+    {
+     "w": " A",
+     "s": 0.0,
+     "e": 0.48
+    },
+    {
+     "w": " história",
+     "s": 0.48,
+     "e": 0.8
+    },
+    {
+     "w": " da",
+     "s": 0.8,
+     "e": 1.02
+    },
+    {
+     "w": " tomografia.",
+     "s": 1.02,
+     "e": 1.94
+    },
+    {
+     "w": " A",
+     "s": 2.1,
+     "e": 2.18
+    },
+    {
+     "w": " tomografia",
+     "s": 2.18,
+     "e": 2.82
+    },
+    {
+     "w": " computadorizada",
+     "s": 2.82,
+     "e": 3.82
+    },
+    {
+     "w": " é",
+     "s": 3.82,
+     "e": 4.32
+    },
+    {
+     "w": " um",
+     "s": 4.32,
+     "e": 4.46
+    },
+    {
+     "w": " exame",
+     "s": 4.46,
+     "e": 4.68
+    },
+    {
+     "w": " de",
+     "s": 4.68,
+     "e": 4.94
+    },
+    {
+     "w": " imagem",
+     "s": 4.94,
+     "e": 5.22
+    },
+    {
+     "w": " que",
+     "s": 5.22,
+     "e": 5.44
+    },
+    {
+     "w": " permite",
+     "s": 5.44,
+     "e": 5.68
+    },
+    {
+     "w": " observar",
+     "s": 5.68,
+     "e": 6.26
+    },
+    {
+     "w": " o",
+     "s": 6.26,
+     "e": 6.36
+    },
+    {
+     "w": " interior",
+     "s": 6.36,
+     "e": 6.66
+    },
+    {
+     "w": " do",
+     "s": 6.66,
+     "e": 6.86
+    },
+    {
+     "w": " corpo",
+     "s": 6.86,
+     "e": 7.06
+    },
+    {
+     "w": " humano",
+     "s": 7.06,
+     "e": 7.36
+    },
+    {
+     "w": " com",
+     "s": 7.36,
+     "e": 7.72
+    },
+    {
+     "w": " bastante",
+     "s": 7.72,
+     "e": 8.06
+    },
+    {
+     "w": " precisão.",
+     "s": 8.06,
+     "e": 9.1
+    }
+   ]
+  },
+  {
+   "start": 9.26,
+   "end": 20.04,
+   "text": "Ela utiliza raios X e tecnologia de computador para produzir imagens detalhadas de órgãos, ossos e tecidos, ajudando os médicos a identificar doenças e lesões.",
+   "words": [
+    {
+     "w": " Ela",
+     "s": 9.26,
+     "e": 9.5
+    },
+    {
+     "w": " utiliza",
+     "s": 9.5,
+     "e": 9.92
+    },
+    {
+     "w": " raios",
+     "s": 9.92,
+     "e": 10.3
+    },
+    {
+     "w": " X",
+     "s": 10.3,
+     "e": 10.62
+    },
+    {
+     "w": " e",
+     "s": 10.62,
+     "e": 10.9
+    },
+    {
+     "w": " tecnologia",
+     "s": 10.9,
+     "e": 11.4
+    },
+    {
+     "w": " de",
+     "s": 11.4,
+     "e": 11.76
+    },
+    {
+     "w": " computador",
+     "s": 11.76,
+     "e": 12.76
+    },
+    {
+     "w": " para",
+     "s": 12.76,
+     "e": 13.12
+    },
+    {
+     "w": " produzir",
+     "s": 13.12,
+     "e": 13.58
+    },
+    {
+     "w": " imagens",
+     "s": 13.58,
+     "e": 13.9
+    },
+    {
+     "w": " detalhadas",
+     "s": 13.9,
+     "e": 14.4
+    },
+    {
+     "w": " de",
+     "s": 14.4,
+     "e": 14.7
+    },
+    {
+     "w": " órgãos,",
+     "s": 14.7,
+     "e": 15.18
+    },
+    {
+     "w": " ossos",
+     "s": 15.38,
+     "e": 15.76
+    },
+    {
+     "w": " e",
+     "s": 15.76,
+     "e": 15.98
+    },
+    {
+     "w": " tecidos,",
+     "s": 15.98,
+     "e": 16.76
+    },
+    {
+     "w": " ajudando",
+     "s": 17.22,
+     "e": 17.56
+    },
+    {
+     "w": " os",
+     "s": 17.56,
+     "e": 17.78
+    },
+    {
+     "w": " médicos",
+     "s": 17.78,
+     "e": 18.1
+    },
+    {
+     "w": " a",
+     "s": 18.1,
+     "e": 18.32
+    },
+    {
+     "w": " identificar",
+     "s": 18.32,
+     "e": 18.9
+    },
+    {
+     "w": " doenças",
+     "s": 18.9,
+     "e": 19.36
+    },
+    {
+     "w": " e",
+     "s": 19.36,
+     "e": 19.56
+    },
+    {
+     "w": " lesões.",
+     "s": 19.56,
+     "e": 20.04
+    }
+   ]
+  },
+  {
+   "start": 20.04,
+   "end": 34.46,
+   "text": "Em 1895 foi a descoberta do raios X. Essa descoberta revolucionou a medicina, pois permitiu que os médicos observassem o interior do corpo humano sem precisar realizar cirurgias.",
+   "words": [
+    {
+     "w": " Em",
+     "s": 20.04,
+     "e": 20.86
+    },
+    {
+     "w": " 1895",
+     "s": 20.86,
+     "e": 22.26
+    },
+    {
+     "w": " foi",
+     "s": 22.26,
+     "e": 23.0
+    },
+    {
+     "w": " a",
+     "s": 23.0,
+     "e": 23.12
+    },
+    {
+     "w": " descoberta",
+     "s": 23.12,
+     "e": 23.48
+    },
+    {
+     "w": " do",
+     "s": 23.48,
+     "e": 23.68
+    },
+    {
+     "w": " raios",
+     "s": 23.68,
+     "e": 24.02
+    },
+    {
+     "w": " X.",
+     "s": 24.02,
+     "e": 24.5
+    },
+    {
+     "w": " Essa",
+     "s": 24.84,
+     "e": 24.9
+    },
+    {
+     "w": " descoberta",
+     "s": 24.9,
+     "e": 25.84
+    },
+    {
+     "w": " revolucionou",
+     "s": 25.84,
+     "e": 26.48
+    },
+    {
+     "w": " a",
+     "s": 26.48,
+     "e": 26.6
+    },
+    {
+     "w": " medicina,",
+     "s": 26.6,
+     "e": 27.4
+    },
+    {
+     "w": " pois",
+     "s": 27.64,
+     "e": 27.76
+    },
+    {
+     "w": " permitiu",
+     "s": 27.76,
+     "e": 28.2
+    },
+    {
+     "w": " que",
+     "s": 28.2,
+     "e": 28.38
+    },
+    {
+     "w": " os",
+     "s": 28.38,
+     "e": 28.66
+    },
+    {
+     "w": " médicos",
+     "s": 28.66,
+     "e": 28.92
+    },
+    {
+     "w": " observassem",
+     "s": 28.92,
+     "e": 29.94
+    },
+    {
+     "w": " o",
+     "s": 29.94,
+     "e": 30.08
+    },
+    {
+     "w": " interior",
+     "s": 30.08,
+     "e": 30.4
+    },
+    {
+     "w": " do",
+     "s": 30.4,
+     "e": 30.64
+    },
+    {
+     "w": " corpo",
+     "s": 30.64,
+     "e": 31.22
+    },
+    {
+     "w": " humano",
+     "s": 31.22,
+     "e": 31.76
+    },
+    {
+     "w": " sem",
+     "s": 31.76,
+     "e": 32.46
+    },
+    {
+     "w": " precisar",
+     "s": 32.46,
+     "e": 33.06
+    },
+    {
+     "w": " realizar",
+     "s": 33.06,
+     "e": 33.46
+    },
+    {
+     "w": " cirurgias.",
+     "s": 33.46,
+     "e": 34.46
+    }
+   ]
+  },
+  {
+   "start": 34.98,
+   "end": 37.54,
+   "text": "Foi um dos primeiros grandes avanços do exame de imagem.",
+   "words": [
+    {
+     "w": " Foi",
+     "s": 34.98,
+     "e": 35.0
+    },
+    {
+     "w": " um",
+     "s": 35.0,
+     "e": 35.06
+    },
+    {
+     "w": " dos",
+     "s": 35.06,
+     "e": 35.2
+    },
+    {
+     "w": " primeiros",
+     "s": 35.2,
+     "e": 35.64
+    },
+    {
+     "w": " grandes",
+     "s": 35.64,
+     "e": 35.9
+    },
+    {
+     "w": " avanços",
+     "s": 35.9,
+     "e": 36.48
+    },
+    {
+     "w": " do",
+     "s": 36.48,
+     "e": 36.64
+    },
+    {
+     "w": " exame",
+     "s": 36.64,
+     "e": 36.92
+    },
+    {
+     "w": " de",
+     "s": 36.92,
+     "e": 37.16
+    },
+    {
+     "w": " imagem.",
+     "s": 37.16,
+     "e": 37.54
+    }
+   ]
+  },
+  {
+   "start": 38.54,
+   "end": 49.76,
+   "text": "Em 1981, o primeiro exame de tomografia foi realizado, o primeiro exame de tomografia computadorizado em paciente.",
+   "words": [
+    {
+     "w": " Em",
+     "s": 38.54,
+     "e": 38.94
+    },
+    {
+     "w": " 1981,",
+     "s": 38.94,
+     "e": 40.02
+    },
+    {
+     "w": " o",
+     "s": 40.48,
+     "e": 40.5
+    },
+    {
+     "w": " primeiro",
+     "s": 40.5,
+     "e": 40.54
+    },
+    {
+     "w": " exame",
+     "s": 40.54,
+     "e": 41.0
+    },
+    {
+     "w": " de",
+     "s": 41.0,
+     "e": 41.3
+    },
+    {
+     "w": " tomografia",
+     "s": 41.3,
+     "e": 42.58
+    },
+    {
+     "w": " foi",
+     "s": 42.58,
+     "e": 42.84
+    },
+    {
+     "w": " realizado,",
+     "s": 42.84,
+     "e": 44.62
+    },
+    {
+     "w": " o",
+     "s": 46.22,
+     "e": 46.42
+    },
+    {
+     "w": " primeiro",
+     "s": 46.42,
+     "e": 46.7
+    },
+    {
+     "w": " exame",
+     "s": 46.7,
+     "e": 47.04
+    },
+    {
+     "w": " de",
+     "s": 47.04,
+     "e": 47.2
+    },
+    {
+     "w": " tomografia",
+     "s": 47.2,
+     "e": 47.94
+    },
+    {
+     "w": " computadorizado",
+     "s": 47.94,
+     "e": 48.72
+    },
+    {
+     "w": " em",
+     "s": 48.72,
+     "e": 48.9
+    },
+    {
+     "w": " paciente.",
+     "s": 48.9,
+     "e": 49.76
+    }
+   ]
+  },
+  {
+   "start": 50.14,
+   "end": 60.54,
+   "text": "Essa tecnologia permitiu criar imagens do interior do corpo, principalmente do cérebro, ajudando os médicos a identificar problemas de saúde com mais precisão.",
+   "words": [
+    {
+     "w": " Essa",
+     "s": 50.14,
+     "e": 50.241
+    },
+    {
+     "w": " tecnologia",
+     "s": 50.274,
+     "e": 50.812
+    },
+    {
+     "w": " permitiu",
+     "s": 50.872,
+     "e": 51.365
+    },
+    {
+     "w": " criar",
+     "s": 51.439,
+     "e": 51.816
+    },
+    {
+     "w": " imagens",
+     "s": 51.9,
+     "e": 52.371
+    },
+    {
+     "w": " do",
+     "s": 52.425,
+     "e": 52.533
+    },
+    {
+     "w": " interior",
+     "s": 52.586,
+     "e": 53.127
+    },
+    {
+     "w": " do",
+     "s": 53.167,
+     "e": 53.247
+    },
+    {
+     "w": " corpo,",
+     "s": 53.287,
+     "e": 53.796
+    },
+    {
+     "w": " principalmente",
+     "s": 53.898,
+     "e": 55.497
+    },
+    {
+     "w": " do",
+     "s": 55.542,
+     "e": 55.632
+    },
+    {
+     "w": " cérebro,",
+     "s": 55.677,
+     "e": 56.265
+    },
+    {
+     "w": " ajudando",
+     "s": 56.326,
+     "e": 56.869
+    },
+    {
+     "w": " os",
+     "s": 56.902,
+     "e": 56.968
+    },
+    {
+     "w": " médicos",
+     "s": 57.024,
+     "e": 57.408
+    },
+    {
+     "w": " a",
+     "s": 57.455,
+     "e": 57.503
+    },
+    {
+     "w": " identificar",
+     "s": 57.574,
+     "e": 58.25
+    },
+    {
+     "w": " problemas",
+     "s": 58.294,
+     "e": 58.643
+    },
+    {
+     "w": " de",
+     "s": 58.681,
+     "e": 58.848
+    },
+    {
+     "w": " saúde",
+     "s": 58.947,
+     "e": 59.259
+    },
+    {
+     "w": " com",
+     "s": 59.319,
+     "e": 59.541
+    },
+    {
+     "w": " mais",
+     "s": 59.611,
+     "e": 59.831
+    },
+    {
+     "w": " precisão.",
+     "s": 59.893,
+     "e": 60.54
+    }
+   ]
+  },
+  {
+   "start": 61.660000000000004,
+   "end": 69.9,
+   "text": "Atualmente, os aparelhos da tomografia são muito mais modernos, rápidos e precisos.",
+   "words": [
+    {
+     "w": " Atualmente,",
+     "s": 61.66,
+     "e": 62.336
+    },
+    {
+     "w": " os",
+     "s": 64.764,
+     "e": 64.791
+    },
+    {
+     "w": " aparelhos",
+     "s": 64.82,
+     "e": 65.317
+    },
+    {
+     "w": " da",
+     "s": 65.38,
+     "e": 65.517
+    },
+    {
+     "w": " tomografia",
+     "s": 65.58,
+     "e": 66.195
+    },
+    {
+     "w": " são",
+     "s": 66.238,
+     "e": 66.361
+    },
+    {
+     "w": " muito",
+     "s": 66.407,
+     "e": 66.641
+    },
+    {
+     "w": " mais",
+     "s": 66.692,
+     "e": 66.954
+    },
+    {
+     "w": " modernos,",
+     "s": 67.03,
+     "e": 67.933
+    },
+    {
+     "w": " rápidos",
+     "s": 68.239,
+     "e": 68.759
+    },
+    {
+     "w": " e",
+     "s": 68.898,
+     "e": 69.061
+    },
+    {
+     "w": " precisos.",
+     "s": 69.163,
+     "e": 69.9
+    }
+   ]
+  },
+  {
+   "start": 69.9,
+   "end": 80.34,
+   "text": "Eles conseguem produzir imagens detalhadas de diferentes partes do corpo, facilitando o diagnóstico de doenças, tumores, fraturas e outras alterações.",
+   "words": [
+    {
+     "w": " Eles",
+     "s": 69.9,
+     "e": 70.2
+    },
+    {
+     "w": " conseguem",
+     "s": 70.2,
+     "e": 70.46
+    },
+    {
+     "w": " produzir",
+     "s": 70.46,
+     "e": 70.94
+    },
+    {
+     "w": " imagens",
+     "s": 70.94,
+     "e": 71.32
+    },
+    {
+     "w": " detalhadas",
+     "s": 71.32,
+     "e": 71.78
+    },
+    {
+     "w": " de",
+     "s": 71.78,
+     "e": 71.94
+    },
+    {
+     "w": " diferentes",
+     "s": 71.94,
+     "e": 72.28
+    },
+    {
+     "w": " partes",
+     "s": 72.28,
+     "e": 72.56
+    },
+    {
+     "w": " do",
+     "s": 72.56,
+     "e": 72.74
+    },
+    {
+     "w": " corpo,",
+     "s": 72.74,
+     "e": 73.7
+    },
+    {
+     "w": " facilitando",
+     "s": 74.06,
+     "e": 74.9
+    },
+    {
+     "w": " o",
+     "s": 74.9,
+     "e": 75.08
+    },
+    {
+     "w": " diagnóstico",
+     "s": 75.08,
+     "e": 75.62
+    },
+    {
+     "w": " de",
+     "s": 75.62,
+     "e": 75.84
+    },
+    {
+     "w": " doenças,",
+     "s": 75.84,
+     "e": 76.64
+    },
+    {
+     "w": " tumores,",
+     "s": 76.96,
+     "e": 77.68
+    },
+    {
+     "w": " fraturas",
+     "s": 78.0,
+     "e": 78.76
+    },
+    {
+     "w": " e",
+     "s": 78.76,
+     "e": 79.32
+    },
+    {
+     "w": " outras",
+     "s": 79.32,
+     "e": 79.56
+    },
+    {
+     "w": " alterações.",
+     "s": 79.56,
+     "e": 80.34
+    }
+   ]
+  },
+  {
+   "start": 81.32,
+   "end": 86.1,
+   "text": "Essa evolução tornou os exames mais eficientes e mais importantes para a medicina.",
+   "words": [
+    {
+     "w": " Essa",
+     "s": 81.32,
+     "e": 81.5
+    },
+    {
+     "w": " evolução",
+     "s": 81.5,
+     "e": 82.26
+    },
+    {
+     "w": " tornou",
+     "s": 82.26,
+     "e": 82.64
+    },
+    {
+     "w": " os",
+     "s": 82.64,
+     "e": 82.86
+    },
+    {
+     "w": " exames",
+     "s": 82.86,
+     "e": 83.22
+    },
+    {
+     "w": " mais",
+     "s": 83.22,
+     "e": 83.52
+    },
+    {
+     "w": " eficientes",
+     "s": 83.52,
+     "e": 84.2
+    },
+    {
+     "w": " e",
+     "s": 84.2,
+     "e": 84.46
+    },
+    {
+     "w": " mais",
+     "s": 84.46,
+     "e": 84.66
+    },
+    {
+     "w": " importantes",
+     "s": 84.66,
+     "e": 85.14
+    },
+    {
+     "w": " para",
+     "s": 85.14,
+     "e": 85.4
+    },
+    {
+     "w": " a",
+     "s": 85.4,
+     "e": 85.62
+    },
+    {
+     "w": " medicina.",
+     "s": 85.62,
+     "e": 86.1
+    }
+   ]
+  }
+ ],
+ "note": "Transcrição automática (Whisper medium) revisada manualmente; tempos por palavra preservados."
+}

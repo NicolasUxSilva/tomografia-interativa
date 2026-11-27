@@ -1,0 +1,738 @@
+{
+ "file": "cuidados com a tomografia.mp3",
+ "segments": [
+  {
+   "start": 0.9199999999999995,
+   "end": 6.48,
+   "text": "As imagens de raios X são interpretadas principalmente pelas diferenças de brilho e tonalidade.",
+   "words": [
+    {
+     "w": " As",
+     "s": 0.9199999999999995,
+     "e": 1.48
+    },
+    {
+     "w": " imagens",
+     "s": 1.48,
+     "e": 1.88
+    },
+    {
+     "w": " de",
+     "s": 1.88,
+     "e": 2.02
+    },
+    {
+     "w": " raios",
+     "s": 2.02,
+     "e": 2.3
+    },
+    {
+     "w": " X",
+     "s": 2.3,
+     "e": 2.6
+    },
+    {
+     "w": " são",
+     "s": 2.6,
+     "e": 2.94
+    },
+    {
+     "w": " interpretadas",
+     "s": 2.94,
+     "e": 3.68
+    },
+    {
+     "w": " principalmente",
+     "s": 3.68,
+     "e": 4.28
+    },
+    {
+     "w": " pelas",
+     "s": 4.28,
+     "e": 4.6
+    },
+    {
+     "w": " diferenças",
+     "s": 4.6,
+     "e": 5.08
+    },
+    {
+     "w": " de",
+     "s": 5.08,
+     "e": 5.32
+    },
+    {
+     "w": " brilho",
+     "s": 5.32,
+     "e": 5.62
+    },
+    {
+     "w": " e",
+     "s": 5.62,
+     "e": 5.74
+    },
+    {
+     "w": " tonalidade.",
+     "s": 5.74,
+     "e": 6.48
+    }
+   ]
+  },
+  {
+   "start": 7.0,
+   "end": 11.68,
+   "text": "Isso acontece porque cada material do corpo permite a passagem de uma quantidade diferente de radiação.",
+   "words": [
+    {
+     "w": " Isso",
+     "s": 7.0,
+     "e": 7.22
+    },
+    {
+     "w": " acontece",
+     "s": 7.22,
+     "e": 7.64
+    },
+    {
+     "w": " porque",
+     "s": 7.64,
+     "e": 7.92
+    },
+    {
+     "w": " cada",
+     "s": 7.92,
+     "e": 8.16
+    },
+    {
+     "w": " material",
+     "s": 8.16,
+     "e": 8.56
+    },
+    {
+     "w": " do",
+     "s": 8.56,
+     "e": 8.72
+    },
+    {
+     "w": " corpo",
+     "s": 8.72,
+     "e": 9.02
+    },
+    {
+     "w": " permite",
+     "s": 9.02,
+     "e": 9.42
+    },
+    {
+     "w": " a",
+     "s": 9.42,
+     "e": 9.62
+    },
+    {
+     "w": " passagem",
+     "s": 9.62,
+     "e": 9.96
+    },
+    {
+     "w": " de",
+     "s": 9.96,
+     "e": 10.06
+    },
+    {
+     "w": " uma",
+     "s": 10.06,
+     "e": 10.2
+    },
+    {
+     "w": " quantidade",
+     "s": 10.2,
+     "e": 10.52
+    },
+    {
+     "w": " diferente",
+     "s": 10.52,
+     "e": 10.94
+    },
+    {
+     "w": " de",
+     "s": 10.94,
+     "e": 11.16
+    },
+    {
+     "w": " radiação.",
+     "s": 11.16,
+     "e": 11.68
+    }
+   ]
+  },
+  {
+   "start": 12.5,
+   "end": 17.38,
+   "text": "Por exemplo, os ossos aparecem brancos porque são mais densos e absorvem uma quantidade maior dos raios X.",
+   "words": [
+    {
+     "w": " Por",
+     "s": 12.5,
+     "e": 12.7
+    },
+    {
+     "w": " exemplo,",
+     "s": 12.7,
+     "e": 13.04
+    },
+    {
+     "w": " os",
+     "s": 13.22,
+     "e": 13.36
+    },
+    {
+     "w": " ossos",
+     "s": 13.36,
+     "e": 13.62
+    },
+    {
+     "w": " aparecem",
+     "s": 13.62,
+     "e": 14.04
+    },
+    {
+     "w": " brancos",
+     "s": 14.04,
+     "e": 14.42
+    },
+    {
+     "w": " porque",
+     "s": 14.42,
+     "e": 14.62
+    },
+    {
+     "w": " são",
+     "s": 14.62,
+     "e": 14.8
+    },
+    {
+     "w": " mais",
+     "s": 14.8,
+     "e": 15.1
+    },
+    {
+     "w": " densos",
+     "s": 15.1,
+     "e": 15.28
+    },
+    {
+     "w": " e",
+     "s": 15.28,
+     "e": 15.38
+    },
+    {
+     "w": " absorvem",
+     "s": 15.38,
+     "e": 15.74
+    },
+    {
+     "w": " uma",
+     "s": 15.74,
+     "e": 15.92
+    },
+    {
+     "w": " quantidade",
+     "s": 15.92,
+     "e": 16.24
+    },
+    {
+     "w": " maior",
+     "s": 16.24,
+     "e": 16.58
+    },
+    {
+     "w": " dos",
+     "s": 16.58,
+     "e": 16.76
+    },
+    {
+     "w": " raios",
+     "s": 16.76,
+     "e": 16.94
+    },
+    {
+     "w": " X.",
+     "s": 16.94,
+     "e": 17.38
+    }
+   ]
+  },
+  {
+   "start": 17.54,
+   "end": 21.84,
+   "text": "Já as regiões mais escuras representam áreas menos densas, como as que contêm ar,",
+   "words": [
+    {
+     "w": " Já",
+     "s": 17.54,
+     "e": 17.74
+    },
+    {
+     "w": " as",
+     "s": 17.74,
+     "e": 17.9
+    },
+    {
+     "w": " regiões",
+     "s": 17.9,
+     "e": 18.1
+    },
+    {
+     "w": " mais",
+     "s": 18.1,
+     "e": 18.44
+    },
+    {
+     "w": " escuras",
+     "s": 18.44,
+     "e": 18.98
+    },
+    {
+     "w": " representam",
+     "s": 18.98,
+     "e": 19.58
+    },
+    {
+     "w": " áreas",
+     "s": 19.58,
+     "e": 19.78
+    },
+    {
+     "w": " menos",
+     "s": 19.78,
+     "e": 20.12
+    },
+    {
+     "w": " densas,",
+     "s": 20.12,
+     "e": 20.88
+    },
+    {
+     "w": " como",
+     "s": 21.0,
+     "e": 21.1
+    },
+    {
+     "w": " as",
+     "s": 21.1,
+     "e": 21.22
+    },
+    {
+     "w": " que",
+     "s": 21.22,
+     "e": 21.36
+    },
+    {
+     "w": " contêm",
+     "s": 21.36,
+     "e": 21.58
+    },
+    {
+     "w": " ar,",
+     "s": 21.58,
+     "e": 21.84
+    }
+   ]
+  },
+  {
+   "start": 22.18,
+   "end": 24.56,
+   "text": "porque permitem que mais radiação chegue ao detector.",
+   "words": [
+    {
+     "w": " porque",
+     "s": 22.18,
+     "e": 22.36
+    },
+    {
+     "w": " permitem",
+     "s": 22.36,
+     "e": 22.78
+    },
+    {
+     "w": " que",
+     "s": 22.78,
+     "e": 22.94
+    },
+    {
+     "w": " mais",
+     "s": 22.94,
+     "e": 23.1
+    },
+    {
+     "w": " radiação",
+     "s": 23.1,
+     "e": 23.76
+    },
+    {
+     "w": " chegue",
+     "s": 23.76,
+     "e": 24.0
+    },
+    {
+     "w": " ao",
+     "s": 24.0,
+     "e": 24.12
+    },
+    {
+     "w": " detector.",
+     "s": 24.12,
+     "e": 24.56
+    }
+   ]
+  },
+  {
+   "start": 25.42,
+   "end": 32.32,
+   "text": "Também existem as regiões acinzentadas, que podem representar os tecidos moles como músculos e órgãos,",
+   "words": [
+    {
+     "w": " Também",
+     "s": 25.42,
+     "e": 26.003
+    },
+    {
+     "w": " existem",
+     "s": 26.1,
+     "e": 26.415
+    },
+    {
+     "w": " as",
+     "s": 26.46,
+     "e": 26.593
+    },
+    {
+     "w": " regiões",
+     "s": 26.66,
+     "e": 26.975
+    },
+    {
+     "w": " acinzentadas,",
+     "s": 27.02,
+     "e": 28.44
+    },
+    {
+     "w": " que",
+     "s": 28.79,
+     "e": 28.82
+    },
+    {
+     "w": " podem",
+     "s": 28.86,
+     "e": 29.06
+    },
+    {
+     "w": " representar",
+     "s": 29.123,
+     "e": 29.82
+    },
+    {
+     "w": " os",
+     "s": 29.873,
+     "e": 29.98
+    },
+    {
+     "w": " tecidos",
+     "s": 30.02,
+     "e": 30.3
+    },
+    {
+     "w": " moles",
+     "s": 30.357,
+     "e": 30.64
+    },
+    {
+     "w": " como",
+     "s": 30.728,
+     "e": 31.08
+    },
+    {
+     "w": " músculos",
+     "s": 31.124,
+     "e": 31.48
+    },
+    {
+     "w": " e",
+     "s": 31.6,
+     "e": 31.72
+    },
+    {
+     "w": " órgãos,",
+     "s": 31.795,
+     "e": 32.32
+    }
+   ]
+  },
+  {
+   "start": 32.66,
+   "end": 34.56,
+   "text": "que possuem uma densidade intermediária.",
+   "words": [
+    {
+     "w": " que",
+     "s": 32.66,
+     "e": 33.04
+    },
+    {
+     "w": " possuem",
+     "s": 33.04,
+     "e": 33.56
+    },
+    {
+     "w": " uma",
+     "s": 33.56,
+     "e": 33.78
+    },
+    {
+     "w": " densidade",
+     "s": 33.78,
+     "e": 34.42
+    },
+    {
+     "w": " intermediária.",
+     "s": 34.42,
+     "e": 34.760000000000005
+    }
+   ]
+  },
+  {
+   "start": 36.04,
+   "end": 40.36,
+   "text": "Então, resumindo, quanto mais os raios X são absorvidos por uma estrutura mais clara,",
+   "words": [
+    {
+     "w": " Então,",
+     "s": 36.04,
+     "e": 36.12
+    },
+    {
+     "w": " resumindo,",
+     "s": 36.22,
+     "e": 36.7
+    },
+    {
+     "w": " quanto",
+     "s": 36.9,
+     "e": 37.02
+    },
+    {
+     "w": " mais",
+     "s": 37.02,
+     "e": 37.3
+    },
+    {
+     "w": " os",
+     "s": 37.3,
+     "e": 37.5
+    },
+    {
+     "w": " raios",
+     "s": 37.5,
+     "e": 37.76
+    },
+    {
+     "w": " X",
+     "s": 37.76,
+     "e": 38.04
+    },
+    {
+     "w": " são",
+     "s": 38.04,
+     "e": 38.3
+    },
+    {
+     "w": " absorvidos",
+     "s": 38.3,
+     "e": 38.74
+    },
+    {
+     "w": " por",
+     "s": 38.74,
+     "e": 38.94
+    },
+    {
+     "w": " uma",
+     "s": 38.94,
+     "e": 39.12
+    },
+    {
+     "w": " estrutura",
+     "s": 39.12,
+     "e": 39.46
+    },
+    {
+     "w": " mais",
+     "s": 39.46,
+     "e": 39.86
+    },
+    {
+     "w": " clara,",
+     "s": 39.86,
+     "e": 40.36
+    }
+   ]
+  },
+  {
+   "start": 40.6,
+   "end": 42.08,
+   "text": "ela tende a aparecer na imagem.",
+   "words": [
+    {
+     "w": " ela",
+     "s": 40.6,
+     "e": 40.74
+    },
+    {
+     "w": " tende",
+     "s": 40.74,
+     "e": 40.98
+    },
+    {
+     "w": " a",
+     "s": 40.98,
+     "e": 41.1
+    },
+    {
+     "w": " aparecer",
+     "s": 41.1,
+     "e": 41.5
+    },
+    {
+     "w": " na",
+     "s": 41.5,
+     "e": 41.74
+    },
+    {
+     "w": " imagem.",
+     "s": 41.74,
+     "e": 42.08
+    }
+   ]
+  },
+  {
+   "start": 42.42,
+   "end": 45.74,
+   "text": "Quanto mais radiação consegue atravessar, mais escura ela aparece.",
+   "words": [
+    {
+     "w": " Quanto",
+     "s": 42.42,
+     "e": 42.68
+    },
+    {
+     "w": " mais",
+     "s": 42.68,
+     "e": 42.88
+    },
+    {
+     "w": " radiação",
+     "s": 42.88,
+     "e": 43.4
+    },
+    {
+     "w": " consegue",
+     "s": 43.4,
+     "e": 43.74
+    },
+    {
+     "w": " atravessar,",
+     "s": 43.74,
+     "e": 44.64
+    },
+    {
+     "w": " mais",
+     "s": 44.78,
+     "e": 44.9
+    },
+    {
+     "w": " escura",
+     "s": 44.9,
+     "e": 45.18
+    },
+    {
+     "w": " ela",
+     "s": 45.18,
+     "e": 45.42
+    },
+    {
+     "w": " aparece.",
+     "s": 45.42,
+     "e": 45.74
+    }
+   ]
+  },
+  {
+   "start": 46.34,
+   "end": 50.42,
+   "text": "É justamente essa diferença que permite identificar as estruturas internas do corpo.",
+   "words": [
+    {
+     "w": " É",
+     "s": 46.34,
+     "e": 46.5
+    },
+    {
+     "w": " justamente",
+     "s": 46.5,
+     "e": 46.84
+    },
+    {
+     "w": " essa",
+     "s": 46.84,
+     "e": 47.1
+    },
+    {
+     "w": " diferença",
+     "s": 47.1,
+     "e": 47.6
+    },
+    {
+     "w": " que",
+     "s": 47.6,
+     "e": 47.94
+    },
+    {
+     "w": " permite",
+     "s": 47.94,
+     "e": 48.22
+    },
+    {
+     "w": " identificar",
+     "s": 48.22,
+     "e": 48.88
+    },
+    {
+     "w": " as",
+     "s": 48.88,
+     "e": 49.22
+    },
+    {
+     "w": " estruturas",
+     "s": 49.22,
+     "e": 49.64
+    },
+    {
+     "w": " internas",
+     "s": 49.64,
+     "e": 49.98
+    },
+    {
+     "w": " do",
+     "s": 49.98,
+     "e": 50.14
+    },
+    {
+     "w": " corpo.",
+     "s": 50.14,
+     "e": 50.42
+    }
+   ]
+  }
+ ],
+ "note": "Transcrição automática (Whisper medium) revisada manualmente; tempos por palavra preservados."
+}
