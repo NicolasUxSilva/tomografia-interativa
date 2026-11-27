@@ -104,7 +104,7 @@ export class Director {
     const k = clamp(L.lt / 0.6);
     // faixas diagonais animadas (wipe)
     g.fillStyle = seg.color;
-    const bandY = 150;
+    const bandY = Math.round(H * 0.31);
     const wipe = Math.round(W * ease(clamp(L.lt / 0.4)));
     g.fillRect(0, bandY, wipe, 6);
     g.fillRect(W - wipe, bandY + 104, wipe, 6);
@@ -123,11 +123,12 @@ export class Director {
     O.bigTitle(g, ['TOMOGRAFIA'], 70, { k, size: 20, color: '#ffffff', outline: '#ff3d7f' });
     if (lt > 1.4) O.text(g, 'COMPUTADORIZADA', W / 2, 104, { size: 16, color: '#36e0ff', align: 'center' });
     if (lt > 2.0) {
-      O.panel(g, 30, 380, W - 60, 40, { fill: 'rgba(0,0,0,0.8)', border: '#ffd200', accent: '#ff3d7f' });
-      O.text(g, 'UM DOCUMENTÁRIO EM 3D LOW-POLY', W / 2, 384, { size: 16, color: '#ffd200', align: 'center', outline: null });
-      O.text(g, '7 CAPÍTULOS · 1 JOGO', W / 2, 400, { size: 16, color: '#fff', align: 'center', outline: null });
+      const py = H - 100;
+      O.panel(g, W / 2 - 105, py, 210, 40, { fill: 'rgba(0,0,0,0.8)', border: '#ffd200', accent: '#ff3d7f' });
+      O.text(g, 'UM DOCUMENTÁRIO EM 3D LOW-POLY', W / 2, py + 4, { size: 16, color: '#ffd200', align: 'center', outline: null });
+      O.text(g, '7 CAPÍTULOS · 1 JOGO', W / 2, py + 20, { size: 16, color: '#fff', align: 'center', outline: null });
     }
-    if (lt > 3 && Math.floor(lt * 3) % 2 === 0) O.text(g, 'PRESS START', W / 2, 440, { size: 8, font: O.FONT_TITLE, color: '#fff', align: 'center' });
+    if (lt > 3 && Math.floor(lt * 3) % 2 === 0) O.text(g, 'PRESS START', W / 2, H - 40, { size: 8, font: O.FONT_TITLE, color: '#fff', align: 'center' });
   }
 
   // -------------------- Encerramento --------------------
@@ -138,11 +139,12 @@ export class Director {
     const g = this.engine.g;
     O.bigTitle(g, ['FIM'], 70, { k: clamp(lt / 0.8), size: 24, color: '#ffd200', outline: '#ff3d7f' });
     if (lt > 0.8) {
-      O.panel(g, 20, 340, W - 40, 76, { fill: 'rgba(0,0,0,0.85)', border: '#36e0ff', accent: '#ff3d7f' });
-      O.text(g, 'AGORA É COM VOCÊ!', W / 2, 346, { size: 16, color: '#36e0ff', align: 'center', outline: null });
-      O.text(g, 'TESTE SEU CONHECIMENTO', W / 2, 364, { size: 16, color: '#fff', align: 'center', outline: null });
-      O.text(g, 'NO MINIGAME DO SITE', W / 2, 380, { size: 16, color: '#fff', align: 'center', outline: null });
-      if (Math.floor(lt * 3) % 2 === 0) O.text(g, '▶ JOGAR AGORA', W / 2, 396, { size: 16, color: '#ffd200', align: 'center', outline: null });
+      const py = H - 140;
+      O.panel(g, W / 2 - 115, py, 230, 76, { fill: 'rgba(0,0,0,0.85)', border: '#36e0ff', accent: '#ff3d7f' });
+      O.text(g, 'AGORA É COM VOCÊ!', W / 2, py + 6, { size: 16, color: '#36e0ff', align: 'center', outline: null });
+      O.text(g, 'TESTE SEU CONHECIMENTO', W / 2, py + 24, { size: 16, color: '#fff', align: 'center', outline: null });
+      O.text(g, 'NO MINIGAME DO SITE', W / 2, py + 40, { size: 16, color: '#fff', align: 'center', outline: null });
+      if (Math.floor(lt * 3) % 2 === 0) O.text(g, '▶ JOGAR AGORA', W / 2, py + 56, { size: 16, color: '#ffd200', align: 'center', outline: null });
     }
     if (lt > 1.5) drawIcon(g, 'radiation', W / 2 - 14, 120, 2);
   }

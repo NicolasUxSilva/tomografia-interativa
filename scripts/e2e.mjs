@@ -32,6 +32,10 @@ for (const vp of [{ name: 'desktop', width: 1366, height: 860 }, { name: 'mobile
   const src = await page.$eval('#video', (v) => v.currentSrc || v.src);
   const head = await fetch(new URL('/video/tomografia-documentario.mp4', url));
   assert(head.ok, `vídeo acessível (${src.split('/').pop()})`);
+  const wantWide = vp.name === 'desktop';
+  assert(src.includes('-16x9') === wantWide, `formato do vídeo: ${wantWide ? 'HORIZONTAL 16:9 no PC' : 'vertical 9:16 no celular'}`);
+  const ratio = await (async () => { await page.waitForFunction(() => document.querySelector('#video').videoWidth > 0, null, { timeout: 20000 }); return page.$eval('#video', (v) => v.videoWidth / v.videoHeight); })();
+  assert(wantWide ? ratio > 1.7 : ratio < 0.6, `proporção real do vídeo carregado: ${ratio.toFixed(2)}`);
   // metadados do vídeo
   await page.waitForFunction(() => document.querySelector('#video').readyState >= 1, null, { timeout: 20000 });
   const dur = await page.$eval('#video', (v) => v.duration);

@@ -1,7 +1,7 @@
 // Player do documentário com controles próprios, lista de capítulos e
 // detecção do fim do vídeo → transição animada com o botão JOGAR AGORA.
 import timeline from '../documentary/timeline.json';
-import { VIDEO_URL, fmtTime, $ } from '../utils/config.js';
+import { VIDEO_URL, VIDEO_URL_WIDE, wideQuery, fmtTime, $ } from '../utils/config.js';
 
 export function setupPlayer({ onPlayNow }) {
   const video = $('#video');
@@ -18,7 +18,20 @@ export function setupPlayer({ onPlayNow }) {
   const list = $('#chapters');
   const marks = $('#seekChapters');
 
-  video.src = VIDEO_URL;
+  // escolhe a orientação do vídeo conforme a tela (troca mantendo a posição se a tela mudar)
+  function applyFormat() {
+    const wide = wideQuery.matches;
+    document.body.classList.toggle('is-wide', wide);
+    const src = wide ? VIDEO_URL_WIDE : VIDEO_URL;
+    if (video.getAttribute('src') === src) return;
+    const t = video.currentTime || 0;
+    const wasPlaying = !video.paused;
+    video.poster = wide ? '/video/poster-16x9.png' : '/video/poster.png';
+    video.src = src;
+    if (t > 0) video.addEventListener('loadedmetadata', () => { video.currentTime = t; if (wasPlaying) video.play().catch(() => {}); }, { once: true });
+  }
+  applyFormat();
+  wideQuery.addEventListener('change', applyFormat);
   const total = () => (isFinite(video.duration) && video.duration > 0 ? video.duration : timeline.total);
 
   // capítulos (intro + 8 trechos; o áudio de Hounsfield integra o capítulo 01)

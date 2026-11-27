@@ -27,7 +27,10 @@ const ONLY = opt('--only', null);
 // Escala de saída (1 = nativo 270x480; o site amplia sem suavização). Use --scale 2 para 540x960.
 const OUT_SCALE = +opt('--scale', 1);
 const CRF = opt('--crf', '31');
-const W = 270, H = 480;
+// --landscape → versão horizontal 16:9 (PC); padrão → vertical 9:16 (celular)
+const LAND = args.includes('--landscape');
+const W = LAND ? 640 : 270, H = LAND ? 360 : 480;
+const SUFFIX = LAND ? '-16x9' : '';
 const cacheDir = path.join(root, '.render-cache');
 fs.mkdirSync(cacheDir, { recursive: true });
 
@@ -42,7 +45,7 @@ chunks.push({ name: '99-outro', start: last.end, end: timeline.total });
 for (const c of chunks) {
   c.f0 = Math.round(c.start * FPS);
   c.f1 = Math.round(c.end * FPS);
-  c.file = path.join(cacheDir, `${c.name}-${FPS}fps.mp4`);
+  c.file = path.join(cacheDir, `${c.name}-${FPS}fps${LAND ? '-land' : ''}.mp4`);
 }
 
 // ---------- servidor vite com receptor de frames ----------
@@ -78,7 +81,7 @@ const server = await createServer({
   ],
 });
 await server.listen();
-const url = server.resolvedUrls.local[0] + 'render.html';
+const url = server.resolvedUrls.local[0] + 'render.html' + (LAND ? '?orient=land' : '');
 console.log('render server', url);
 
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
@@ -126,7 +129,7 @@ await server.close();
 if (ONLY) process.exit(0);
 
 // ---------- montagem final ----------
-const list = path.join(cacheDir, `concat-${FPS}.txt`);
+const list = path.join(cacheDir, `concat-${FPS}${SUFFIX}.txt`);
 fs.writeFileSync(list, chunks.map((c) => `file '${c.file}'`).join('\n'));
 
 // áudio: cada narração original posicionada no seu offset (sem cortes, sem alterar velocidade)
@@ -141,7 +144,7 @@ timeline.segments.forEach((s, i) => {
 filters.push(`${timeline.segments.map((_, i) => `[a${i}]`).join('')}amix=inputs=${timeline.segments.length}:normalize=0:dropout_transition=0,apad,atrim=0:${timeline.total}[aout]`);
 filters.push(`[0:v]scale=${W * OUT_SCALE}:${H * OUT_SCALE}:flags=neighbor,format=yuv420p[vout]`);
 
-const outFile = path.join(root, 'public/video/tomografia-documentario.mp4');
+const outFile = path.join(root, `public/video/tomografia-documentario${SUFFIX}.mp4`);
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
 const ffArgs = [
   '-y', '-v', 'error',
@@ -158,6 +161,6 @@ const ffArgs = [
 console.log('montando vídeo final...');
 execFileSync('ffmpeg', ffArgs, { stdio: 'inherit' });
 // pôster
-execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', '2.8', '-i', outFile, '-frames:v', '1', path.join(root, 'public/video/poster.png')]);
+execFileSync('ffmpeg', ['-y', '-v', 'error', '-ss', '2.8', '-i', outFile, '-frames:v', '1', path.join(root, `public/video/poster${SUFFIX}.png`)]);
 const size = fs.statSync(outFile).size / 1e6;
 console.log(`OK → ${path.relative(root, outFile)} (${size.toFixed(1)} MB, ${timeline.total.toFixed(1)}s)`);

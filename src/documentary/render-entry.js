@@ -5,6 +5,10 @@ import '@fontsource/press-start-2p/latin-ext.css';
 import '@fontsource/vt323/latin.css';
 import '@fontsource/vt323/latin-ext.css';
 import { Director, timeline } from './director.js';
+import { setResolution } from './engine/core.js';
+
+// ?orient=land → versão horizontal 16:9 (PC)
+if (new URLSearchParams(location.search).get('orient') === 'land') setResolution(640, 360);
 
 const canvas = document.getElementById('out');
 let director;

@@ -2,8 +2,15 @@
 // snap de vértices em grade (estética PS1) e pós-processamento com dithering.
 import * as THREE from 'three';
 
-export const W = 270;
-export const H = 480;
+// Resolução nativa: 270x480 (vertical 9:16, celular) ou 640x360 (horizontal 16:9, PC).
+// Exportadas como ligações “vivas”: defina com setResolution() ANTES de criar o Engine.
+export let W = 270;
+export let H = 480;
+export function setResolution(w, h) {
+  W = w;
+  H = h;
+}
+export const isLandscape = () => W > H;
 
 /** Material Lambert flat com snap de vértices na grade de pixels. */
 export function mat(color = 0xffffff, opts = {}) {
@@ -37,7 +44,7 @@ export function glow(color = 0xffffff, opts = {}) {
   return m;
 }
 
-const SNAP = `
+const SNAP = () => `
 #include <project_vertex>
 {
   vec2 grid = vec2(${(W / 2).toFixed(1)}, ${(H / 2).toFixed(1)});
@@ -49,7 +56,7 @@ const SNAP = `
 
 function snapify(m) {
   m.onBeforeCompile = (shader) => {
-    shader.vertexShader = shader.vertexShader.replace('#include <project_vertex>', SNAP);
+    shader.vertexShader = shader.vertexShader.replace('#include <project_vertex>', SNAP());
   };
   m.customProgramCacheKey = () => 'snap';
 }

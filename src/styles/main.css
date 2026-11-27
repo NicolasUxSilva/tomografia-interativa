@@ -353,3 +353,17 @@ main, .topbar, .site-footer { position: relative; z-index: 2; }
 .end-content .btn-play { font-size: clamp(12px, 3.4vw, 16px); padding: 14px 16px; max-width: 100%; }
 .end-content .btn-play::before, .end-content .btn-play::after { display: none; }
 .screen-end .game-title { font-size: clamp(18px, 6vw, 56px); max-width: 100%; overflow-wrap: anywhere; }
+
+/* ===== PC: vídeo horizontal 16:9 em destaque ===== */
+body.is-wide .hero { grid-template-columns: 1fr; justify-items: center; gap: 18px; max-width: 1100px; }
+body.is-wide .hero-text { display: contents; }
+body.is-wide .hero-text > .kicker { order: 1; margin: 0; }
+body.is-wide .title { order: 2; margin: 0; font-size: clamp(30px, 5vw, 56px); text-align: center; }
+body.is-wide .subtitle { order: 3; max-width: 820px; text-align: center; margin: 0; }
+body.is-wide .console { order: 4; width: min(1040px, 100%); }
+body.is-wide .console-screen { aspect-ratio: 16 / 9; }
+body.is-wide .chapters { order: 5; width: min(1040px, 100%); max-width: none; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 6px 0 0; }
+body.is-wide .files { order: 6; }
+body.is-wide .big-play { width: 120px; height: 120px; font-size: 52px; }
+body.is-wide .end-content h2 { font-size: clamp(14px, 2vw, 22px); }
+body.is-wide .end-content .btn-play { font-size: 20px; padding: 18px 28px; }

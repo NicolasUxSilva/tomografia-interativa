@@ -166,7 +166,7 @@ export default function care({ seg, at }) {
         O.text(g, 'CLARO', 250, 120, { size: 16, color: '#fff', align: 'right' });
       }
       if (lt > T.ident - 0.5) {
-        drawIcon(g, 'check', 236, 44, 2);
+        drawIcon(g, 'check', W - 34, 44, 2);
       }
     },
   };

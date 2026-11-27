@@ -3,7 +3,7 @@
 // área citada no áudio. A roda gira até a área mencionada; em cada diorama há personagens e
 // objetos low-poly + uma imagem tomográfica ilustrativa.
 import * as THREE from 'three';
-import { mat, glow, span, ease, easeBack, lerp, pulse, clamp } from '../engine/core.js';
+import { mat, glow, span, ease, easeBack, lerp, pulse, clamp, W } from '../engine/core.js';
 import { stage, textPlane, icon, confetti } from '../engine/kit.js';
 import { mesh, box, cyl, person, pose, ctScanner, sliceDisc, stretcher, bodyXray } from '../engine/models.js';
 import { gridTex, checkerTex, noiseTex, hazardTex, woodTex } from '../engine/textures.js';
@@ -239,7 +239,7 @@ export default function uses({ seg, at }) {
         const col = '#' + new THREE.Color(a.color).getHexString();
         O.infoBox(g, 12, 42, [{ t: a.label, c: col }, a.sub], { k: span(lt, times[idx] - 0.8, times[idx]), color: col });
         // contador de áreas
-        O.text(g, `${idx + 1}/${AREAS.length}`, 258, 44, { size: 16, color: '#fff', align: 'right' });
+        O.text(g, `${idx + 1}/${AREAS.length}`, W - 12, 44, { size: 16, color: '#fff', align: 'right' });
       }
       if (lt < times[0] - 1) O.infoBox(g, 12, 42, [{ t: 'TECNOLOGIA ESSENCIAL', c: '#00e08a' }, 'NA MEDICINA MODERNA'], { k: span(lt, 0.5, 1.2), color: '#00e08a' });
       if (lt > T.portanto - 0.5 && lt < T.limita - 0.5) O.infoBox(g, 12, 42, [{ t: 'DIAGNÓSTICO', c: '#00e08a' }, 'ACOMPANHAMENTO', 'TRATAMENTO'], { k: span(lt, T.portanto - 0.5, T.portanto + 0.3), color: '#00e08a' });

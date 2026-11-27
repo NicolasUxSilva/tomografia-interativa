@@ -13,6 +13,17 @@ export function stage({ bg = 0x101030, fog = null, fov = 55, hemi = [0xbfe3ff, 0
   d.position.set(...sun[2]);
   scene.add(d);
   const camera = new THREE.PerspectiveCamera(fov, W / H, 0.05, 200);
+  if (W > H) {
+    // 16:9: o quadro é mais largo; aperta um pouco o campo vertical para manter os personagens grandes
+    const base = camera.updateProjectionMatrix.bind(camera);
+    camera.updateProjectionMatrix = () => {
+      const f = camera.fov;
+      camera.fov = f * 0.82;
+      base();
+      camera.fov = f;
+    };
+    camera.updateProjectionMatrix();
+  }
   return { scene, camera, sunLight: d };
 }
 

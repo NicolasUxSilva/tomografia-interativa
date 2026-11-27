@@ -33,7 +33,12 @@ export function setupGame({ onBackToDoc }) {
   async function ensureScene() {
     if (director) return;
     try {
-      const { Director } = await import('../documentary/director.js');
+      const [{ Director }, { setResolution }, { wideQuery }] = await Promise.all([
+        import('../documentary/director.js'),
+        import('../documentary/engine/core.js'),
+        import('../utils/config.js'),
+      ]);
+      if (wideQuery.matches) setResolution(640, 360); // cenário horizontal no PC
       director = new Director($('#gameScene'));
     } catch (e) {
       console.warn('Cenário 3D indisponível', e);
