@@ -64,3 +64,8 @@ O render é feito por etapas (abertura, cada capítulo, final) e guarda o result
 O projeto já está pronto: basta importar o repositório na Vercel (framework **Vite**, build `npm run build`, saída `dist`). O `vercel.json` já define isso.
 
 Há duas versões do vídeo (MP4 H.264 + AAC, 16:37): **horizontal 16:9** 640×360 (`public/video/tomografia-documentario-16x9.mp4`, usada no PC — gerada com `npm run render -- --landscape`) e **vertical 9:16** 270×480 (`public/video/tomografia-documentario.mp4`, usada no celular). O site escolhe automaticamente pelo formato da tela (`VITE_VIDEO_URL_16X9` / `VITE_VIDEO_URL` permitem hospedar fora); o site o amplia com `image-rendering: pixelated`, sem suavizar os pixels. Para hospedar o vídeo em outro lugar (CDN, bucket), defina a variável de ambiente **`VITE_VIDEO_URL`** na Vercel com a URL do MP4.
+
+## Legendas
+
+- **No site:** a legenda é desenhada por cima do vídeo como texto real (fonte VT323), mantendo o visual do documentário (caixa escura, borda branca, palavras-chave em amarelo, faixa na cor do capítulo), mas nítida em qualquer tamanho e em tela cheia. Botão **CC** liga/desliga. Por isso os vídeos do site são renderizados com `--nosubs`.
+- **MP4 para download** com legenda gravada em alta resolução: `node scripts/export-download.mjs` (horizontal 1280×720) ou `node scripts/export-download.mjs --vertical` (540×960). Requer `pip install fonttools brotli` para converter a fonte.
