@@ -31,6 +31,8 @@ const CRF = opt('--crf', '31');
 const LAND = args.includes('--landscape');
 const W = LAND ? 640 : 270, H = LAND ? 360 : 480;
 const SUFFIX = LAND ? '-16x9' : '';
+// --nosubs → sem legenda gravada (o site mostra a legenda em alta resolução sobre o vídeo)
+const NOSUBS = args.includes('--nosubs');
 const cacheDir = path.join(root, '.render-cache');
 fs.mkdirSync(cacheDir, { recursive: true });
 
@@ -45,7 +47,7 @@ chunks.push({ name: '99-outro', start: last.end, end: timeline.total });
 for (const c of chunks) {
   c.f0 = Math.round(c.start * FPS);
   c.f1 = Math.round(c.end * FPS);
-  c.file = path.join(cacheDir, `${c.name}-${FPS}fps${LAND ? '-land' : ''}.mp4`);
+  c.file = path.join(cacheDir, `${c.name}-${FPS}fps${LAND ? '-land' : ''}${NOSUBS ? '-ns' : ''}.mp4`);
 }
 
 // ---------- servidor vite com receptor de frames ----------
@@ -81,7 +83,7 @@ const server = await createServer({
   ],
 });
 await server.listen();
-const url = server.resolvedUrls.local[0] + 'render.html' + (LAND ? '?orient=land' : '');
+const url = server.resolvedUrls.local[0] + 'render.html?orient=' + (LAND ? 'land' : 'port') + (NOSUBS ? '&subs=0' : '');
 console.log('render server', url);
 
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
@@ -129,7 +131,7 @@ await server.close();
 if (ONLY) process.exit(0);
 
 // ---------- montagem final ----------
-const list = path.join(cacheDir, `concat-${FPS}${SUFFIX}.txt`);
+const list = path.join(cacheDir, `concat-${FPS}${SUFFIX}${NOSUBS ? '-ns' : ''}.txt`);
 fs.writeFileSync(list, chunks.map((c) => `file '${c.file}'`).join('\n'));
 
 // áudio: cada narração original posicionada no seu offset (sem cortes, sem alterar velocidade)

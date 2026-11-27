@@ -16,6 +16,8 @@ let director;
 async function init() {
   await Promise.all([document.fonts.load('16px VT323'), document.fonts.load('8px "Press Start 2P"'), document.fonts.load('16px VT323', 'ÁÉÍÓÚÇÃÕáéíóúçãõ')]);
   director = new Director(canvas);
+  // ?subs=0 → vídeo sem legenda gravada (o site desenha a legenda nítida por cima)
+  director.burnSubtitles = new URLSearchParams(location.search).get('subs') !== '0';
   window.__timeline = timeline;
   window.__ready = true;
 }

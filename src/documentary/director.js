@@ -16,6 +16,7 @@ export class Director {
     this.engine = new Engine(canvas);
     this.active = null; // { id, inst }
     this.card = null;
+    this.burnSubtitles = true;
   }
 
   locate(t) {
@@ -70,7 +71,8 @@ export class Director {
       e.render(inst.scene, inst.camera, { fade: Math.max(fadeIn, fadeOut), fadeColor: 0x000000 });
       inst.overlay?.(g, info);
       O.hud(g, { chapter: seg.chapter, title: seg.title, color: seg.color, progress: L.lt / seg.duration, t });
-      if (ci.cue) O.subtitle(g, { ...ci.cue, accent: seg.color }, t);
+      // legendas gravadas no vídeo (desligadas quando o site as exibe em alta resolução por cima)
+      if (ci.cue && this.burnSubtitles) O.subtitle(g, { ...ci.cue, accent: seg.color }, t);
     }
     e.compose();
   }

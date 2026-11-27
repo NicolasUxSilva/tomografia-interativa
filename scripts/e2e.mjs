@@ -45,6 +45,14 @@ for (const vp of [{ name: 'desktop', width: 1366, height: 860 }, { name: 'mobile
   await page.click('#bigPlay');
   await page.waitForTimeout(800);
   assert(!(await page.$eval('#video', (v) => v.paused)), 'vídeo reproduz');
+  await page.$eval('#video', (v) => { v.currentTime = 108; });
+  await page.waitForTimeout(700);
+  const cc = await page.$eval('.cc-line', (e) => e.textContent.trim());
+  assert(cc.length > 3, `legenda em alta resolução sobre o vídeo: "${cc}"`);
+  await page.click('#btnCC');
+  await page.waitForTimeout(200);
+  assert(!(await page.$eval('#cc', (e) => e.classList.contains('is-on'))), 'botão CC desliga a legenda');
+  await page.click('#btnCC');
   await page.click('#chapters li:nth-child(5) button');
   await page.waitForTimeout(600);
   const t5 = await page.$eval('#video', (v) => v.currentTime);

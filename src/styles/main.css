@@ -367,3 +367,28 @@ body.is-wide .files { order: 6; }
 body.is-wide .big-play { width: 120px; height: 120px; font-size: 52px; }
 body.is-wide .end-content h2 { font-size: clamp(14px, 2vw, 22px); }
 body.is-wide .end-content .btn-play { font-size: 20px; padding: 18px 28px; }
+
+/* ===== Legenda em alta resolução sobre o vídeo (identidade do documentário, mais legível) ===== */
+.console-screen { container-type: size; }
+.cc {
+  position: absolute; left: 0; right: 0; bottom: 4.5%; z-index: 3; display: flex; justify-content: center;
+  pointer-events: none; padding: 0 4%;
+  font-size: max(15px, min(5cqh, 6.2cqw));
+}
+.cc-line {
+  margin: 0; max-width: 100%; padding: .18em .6em .22em; text-align: center;
+  font-family: var(--font-text); line-height: 1.02; color: #fff; letter-spacing: .01em;
+  background: rgba(6, 6, 28, .86);
+  border: max(2px, .09em) solid #fff;
+  box-shadow: 0 max(2px, .1em) 0 var(--cc-accent, var(--cyan)), .12em .12em 0 max(2px, .1em) #000;
+  text-shadow: .06em .06em 0 #000;
+  -webkit-font-smoothing: antialiased;
+  text-wrap: balance;
+  opacity: 0; transform: translateY(.5em);
+}
+.cc.is-on .cc-line { opacity: 1; transform: none; animation: ccIn .2s steps(4); }
+.cc-line mark { background: none; color: #ffd200; }
+@keyframes ccIn { from { opacity: 0; transform: translateY(.5em); } }
+.ctl-cc { font-family: var(--font-title); font-size: 10px; }
+.ctl-cc.is-off { opacity: .45; text-decoration: line-through; }
+.console-screen:fullscreen .cc { bottom: 6%; }

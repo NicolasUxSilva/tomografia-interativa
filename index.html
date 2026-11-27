@@ -43,7 +43,11 @@
 
         <div class="console" id="console">
           <div class="console-screen">
-            <video id="video" playsinline preload="metadata" aria-label="Documentário Tomografia"></video>
+            <video id="video" playsinline preload="metadata" aria-label="Documentário Tomografia">
+              <!-- faixa nativa (usada pelo player em tela cheia do iPhone) -->
+              <track kind="subtitles" srclang="pt-BR" label="Português" src="/subtitles/documentario-pt-BR.vtt" />
+            </video>
+            <div class="cc" id="cc" aria-hidden="true"><p class="cc-line"></p></div>
             <button class="big-play" id="bigPlay" aria-label="Reproduzir documentário"><span>▶</span></button>
             <div class="video-error" id="videoError" hidden>
               <p>NÃO FOI POSSÍVEL CARREGAR O VÍDEO.</p>
@@ -71,6 +75,7 @@
               <div class="seek-head" id="seekHead"></div>
             </div>
             <span class="time" id="time">00:00 / 00:00</span>
+            <button class="ctl ctl-cc" id="btnCC" aria-label="Legendas" aria-pressed="true" title="Legendas">CC</button>
             <button class="ctl" id="btnMute" aria-label="Silenciar">🔊</button>
             <button class="ctl" id="btnFs" aria-label="Tela cheia">⛶</button>
           </div>

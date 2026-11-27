@@ -2,6 +2,7 @@
 // detecção do fim do vídeo → transição animada com o botão JOGAR AGORA.
 import timeline from '../documentary/timeline.json';
 import { VIDEO_URL, VIDEO_URL_WIDE, wideQuery, fmtTime, $ } from '../utils/config.js';
+import { setupSubtitles } from './subtitles.js';
 
 export function setupPlayer({ onPlayNow }) {
   const video = $('#video');
@@ -31,6 +32,7 @@ export function setupPlayer({ onPlayNow }) {
     if (t > 0) video.addEventListener('loadedmetadata', () => { video.currentTime = t; if (wasPlaying) video.play().catch(() => {}); }, { once: true });
   }
   applyFormat();
+  setupSubtitles(video, $('#cc'), $('#btnCC'));
   wideQuery.addEventListener('change', applyFormat);
   const total = () => (isFinite(video.duration) && video.duration > 0 ? video.duration : timeline.total);
 
